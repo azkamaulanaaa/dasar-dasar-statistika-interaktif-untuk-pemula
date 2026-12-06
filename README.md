@@ -4,21 +4,7 @@ Situs pembelajaran interaktif berbahasa Indonesia untuk RPS Statistika EKU60004.
 
 ## Membuka situs
 
-Buka `index.html` di browser modern, atau jalankan server lokal dari direktori proyek.
-
-```sh
-python3 -m http.server 8000
-```
-
-Buka <http://localhost:8000>. Situs memakai HTML, CSS, JavaScript, serta Canvas. Tidak diperlukan instalasi paket atau langkah build. Progres disimpan per browser. Jika membuka lewat `file://`, ketersediaan penyimpanan progres bergantung pada browser.
-
-## Publikasi gratis melalui GitHub Pages
-
-1. Buat repositori **publik** di GitHub. Unggah **isi** direktori proyek ke root cabang `main`. Pastikan `index.html` dan folder `assets/` tersedia di root.
-2. Pada repositori, buka **Settings → Pages**. Pada **Build and deployment**, pilih **Deploy from a branch**, cabang `main`, dan folder `/(root)`. Simpan.
-3. Setelah deployment berhasil, buka **Visit site** dari pengaturan Pages. Tautan bab memakai hash dan aset memakai jalur relatif agar proyek dapat berjalan dari subjalur repositori.
-
-Lihat [konfigurasi sumber publikasi GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+Buka https://azkamaulanaaa.github.io/dasar-dasar-statistika-interaktif-untuk-pemula/
 
 ## Berkas utama
 
