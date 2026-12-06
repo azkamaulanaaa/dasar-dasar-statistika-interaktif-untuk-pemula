@@ -1,0 +1,3694 @@
+{
+  "pengertian": {
+    "\\mu=\\frac{1}{N}\\sum_{i=1}^{N} x_i,\\qquad \\bar x=\\frac{1}{n}\\sum_{i=1}^{n}x_i": [
+      [
+        "\\mu",
+        "Rata-rata seluruh populasi."
+      ],
+      [
+        "\\bar x",
+        "Rata-rata nilai dalam sampel."
+      ],
+      [
+        "x_i",
+        "Nilai pengamatan ke-i, misalnya pengeluaran rumah tangga ke-i."
+      ],
+      [
+        "i",
+        "Nomor pengamatan dalam penjumlahan."
+      ],
+      [
+        "N,\\ n",
+        "Banyaknya unit populasi dan banyaknya unit sampel."
+      ],
+      [
+        "\\sum",
+        "Menjumlahkan nilai pengamatan yang ditentukan oleh batas indeks."
+      ]
+    ],
+    "\\hat p=\\frac{72}{120}=0{,}60": [
+      [
+        "\\hat p",
+        "Taksiran proporsi kios yang menerima pembayaran digital."
+      ],
+      [
+        "72,\\ 120",
+        "Jumlah kios yang menerima pembayaran digital dan jumlah kios yang disurvei."
+      ]
+    ],
+    "\\frac{18}{188}\\times100\\,\\%\\approx9{,}6\\,\\%": [
+      [
+        "18,\\ 188",
+        "Jumlah nilai pengeluaran yang hilang dan jumlah catatan unik."
+      ],
+      [
+        "9{,}6\\,\\%",
+        "Perkiraan persentase nilai pengeluaran yang hilang."
+      ]
+    ]
+  },
+  "penyajian": {
+    "p_i=\\frac{f_i}{n}": [
+      [
+        "p_i",
+        "Proporsi pengamatan dalam kelas ke-i."
+      ],
+      [
+        "f_i",
+        "Banyaknya pengamatan dalam kelas ke-i."
+      ],
+      [
+        "n",
+        "Banyaknya seluruh pengamatan."
+      ],
+      [
+        "i",
+        "Nomor kelas."
+      ]
+    ],
+    "F_i=\\sum_{j=1}^{i} f_j": [
+      [
+        "F_i",
+        "Frekuensi kumulatif hingga kelas ke-i."
+      ],
+      [
+        "f_j",
+        "Frekuensi pada kelas ke-j."
+      ],
+      [
+        "j,\\ i",
+        "Indeks penjumlahan dan kelas terakhir yang dihitung."
+      ]
+    ],
+    "h_i=\\frac{f_i}{w_i},\\qquad A_i=h_iw_i=f_i": [
+      [
+        "h_i",
+        "Tinggi batang histogram untuk kelas ke-i."
+      ],
+      [
+        "f_i",
+        "Frekuensi kelas ke-i."
+      ],
+      [
+        "w_i",
+        "Lebar kelas ke-i, yaitu selisih batas atas dan batas bawah."
+      ],
+      [
+        "A_i",
+        "Luas batang kelas ke-i, sama dengan frekuensinya pada skala ini."
+      ]
+    ],
+    "\\frac{1}{5}=0{,}20": [
+      [
+        "1,\\ 5",
+        "Nilai 1 atau 3 muncul satu kali dari lima pengamatan."
+      ],
+      [
+        "0{,}20",
+        "Proporsi untuk masing-masing nilai tersebut."
+      ]
+    ],
+    "\\frac{3}{5}=0{,}60": [
+      [
+        "3,\\ 5",
+        "Nilai 2 muncul tiga kali dari lima pengamatan."
+      ],
+      [
+        "0{,}60",
+        "Proporsi pengamatan dengan nilai 2."
+      ]
+    ],
+    "3+5=8": [
+      [
+        "3,\\ 5",
+        "Frekuensi dua kelas pertama."
+      ],
+      [
+        "8",
+        "Banyaknya pengamatan dengan nilai di bawah 20."
+      ]
+    ],
+    "\\frac{8}{10}=80\\,\\%": [
+      [
+        "8,\\ 10",
+        "Jumlah pengamatan di bawah 20 dan jumlah seluruh pengamatan."
+      ],
+      [
+        "80\\,\\%",
+        "Persentase pengamatan di bawah 20."
+      ]
+    ],
+    "\\frac{10}{5}=2": [
+      [
+        "10,\\ 5",
+        "Frekuensi dan lebar kelas pertama."
+      ],
+      [
+        "2",
+        "Tinggi batang per satuan lebar kelas."
+      ]
+    ],
+    "\\frac{15}{10}=1{,}5": [
+      [
+        "15,\\ 10",
+        "Frekuensi dan lebar kelas kedua."
+      ],
+      [
+        "1{,}5",
+        "Tinggi batang per satuan lebar kelas."
+      ]
+    ],
+    "\\frac{20}{20}=1": [
+      [
+        "20,\\ 20",
+        "Frekuensi dan lebar kelas ketiga."
+      ],
+      [
+        "1",
+        "Tinggi batang per satuan lebar kelas."
+      ]
+    ],
+    "0{,}80\\times30=24": [
+      [
+        "0{,}80",
+        "Proporsi untuk persentil ke-80."
+      ],
+      [
+        "30,\\ 24",
+        "Jumlah pengamatan dan posisi kumulatif persentil yang dicari."
+      ]
+    ],
+    "\\frac{24-14}{12}=\\frac{10}{12}": [
+      [
+        "24-14",
+        "Posisi persentil setelah mengurangi jumlah pengamatan sebelum kelas."
+      ],
+      [
+        "12",
+        "Frekuensi dalam kelas persentil."
+      ]
+    ],
+    "P_{80}\\approx20+\\frac{10}{12}\\times10\\approx28{,}33": [
+      [
+        "P_{80}",
+        "Taksiran persentil ke-80."
+      ],
+      [
+        "20,\\ 10",
+        "Batas bawah dan lebar kelas persentil."
+      ],
+      [
+        "\\frac{10}{12}",
+        "Fraksi lebar kelas yang ditambahkan ke batas bawah."
+      ]
+    ]
+  },
+  "pemusatan": {
+    "\\bar x=\\frac{\\sum_{i=1}^n x_i}{n}": [
+      [
+        "\\bar x",
+        "Rata-rata sampel."
+      ],
+      [
+        "x_i",
+        "Nilai pengamatan ke-i."
+      ],
+      [
+        "i",
+        "Indeks dari pengamatan pertama sampai terakhir."
+      ],
+      [
+        "n",
+        "Jumlah pengamatan."
+      ]
+    ],
+    "\\bar x_{\\mathrm{kelompok}}\\approx\\frac{\\sum_i f_i m_i}{\\sum_i f_i}": [
+      [
+        "\\bar x_{\\mathrm{kelompok}}",
+        "Perkiraan rata-rata berdasarkan kelas data."
+      ],
+      [
+        "f_i",
+        "Jumlah pengamatan dalam kelas ke-i."
+      ],
+      [
+        "m_i",
+        "Titik tengah kelas ke-i."
+      ],
+      [
+        "\\sum_i f_i",
+        "Jumlah pengamatan di semua kelas."
+      ]
+    ],
+    "\\bar x_w=\\frac{\\sum_i w_i x_i}{\\sum_i w_i}": [
+      [
+        "\\bar x_w",
+        "Rata-rata tertimbang."
+      ],
+      [
+        "x_i",
+        "Nilai pengamatan ke-i."
+      ],
+      [
+        "w_i",
+        "Bobot yang diberikan pada pengamatan ke-i."
+      ],
+      [
+        "\\sum_i w_i",
+        "Jumlah seluruh bobot."
+      ]
+    ],
+    "\\mathrm{Median}_{\\mathrm{kelompok}}\\approx L+\\left(\\frac{n/2-C}{f}\\right)w": [
+      [
+        "\\mathrm{Median}_{\\mathrm{kelompok}}",
+        "Perkiraan median berdasarkan kelas data."
+      ],
+      [
+        "n",
+        "Jumlah seluruh pengamatan."
+      ],
+      [
+        "L",
+        "Batas bawah kelas median."
+      ],
+      [
+        "C",
+        "Frekuensi kumulatif sebelum kelas median."
+      ],
+      [
+        "f",
+        "Frekuensi di kelas median."
+      ],
+      [
+        "w",
+        "Lebar kelas median."
+      ]
+    ],
+    "\\mathrm{Modus}_{\\mathrm{kelompok}}\\approx L+\\left(\\frac{d_1}{d_1+d_2}\\right)w": [
+      [
+        "\\mathrm{Modus}_{\\mathrm{kelompok}}",
+        "Perkiraan modus berdasarkan kelas data."
+      ],
+      [
+        "L",
+        "Batas bawah kelas modal."
+      ],
+      [
+        "d_1",
+        "Frekuensi kelas modal dikurangi frekuensi kelas sebelumnya."
+      ],
+      [
+        "d_2",
+        "Frekuensi kelas modal dikurangi frekuensi kelas sesudahnya."
+      ],
+      [
+        "w",
+        "Lebar kelas modal."
+      ]
+    ],
+    "G=\\sqrt[n]{\\prod_{i=1}^{n} x_i}": [
+      [
+        "G",
+        "Rata-rata geometrik."
+      ],
+      [
+        "x_i",
+        "Nilai positif pada pengamatan ke-i."
+      ],
+      [
+        "n",
+        "Banyaknya nilai yang dikalikan sekaligus derajat akarnya."
+      ],
+      [
+        "\\prod",
+        "Mengalikan seluruh nilai dalam rentang indeks."
+      ]
+    ],
+    "\\bar r_{\\mathrm{majemuk}}=\\sqrt[n]{\\prod_{i=1}^n(1+r_i)}-1": [
+      [
+        "\\bar r_{\\mathrm{majemuk}}",
+        "Laju pertumbuhan tetap yang setara selama seluruh periode."
+      ],
+      [
+        "r_i",
+        "Laju pertumbuhan pada periode ke-i dalam bentuk desimal."
+      ],
+      [
+        "1+r_i",
+        "Faktor perubahan pada periode ke-i."
+      ],
+      [
+        "n",
+        "Banyaknya periode."
+      ]
+    ],
+    "k=1+(n-1)p": [
+      [
+        "k",
+        "Posisi kuantil dalam data yang diurutkan dari nilai terkecil."
+      ],
+      [
+        "n",
+        "Jumlah pengamatan."
+      ],
+      [
+        "p",
+        "Proporsi posisi kuantil dari 0 sampai 1, misalnya 0,75 untuk kuartil ketiga."
+      ]
+    ],
+    "Q_{p,\\mathrm{kelompok}}\\approx L+\\left(\\frac{np-C}{f}\\right)w": [
+      [
+        "Q_{p,\\mathrm{kelompok}}",
+        "Perkiraan kuantil ke-p berdasarkan data berkelompok."
+      ],
+      [
+        "n,\\ p",
+        "Jumlah pengamatan dan proporsi posisi kuantil."
+      ],
+      [
+        "L",
+        "Batas bawah kelas yang memuat posisi np."
+      ],
+      [
+        "C",
+        "Frekuensi kumulatif sebelum kelas kuantil."
+      ],
+      [
+        "f,\\ w",
+        "Frekuensi dan lebar kelas kuantil."
+      ]
+    ],
+    "\\bar x=\\frac{2+3+3+5+12}{5}=5": [
+      [
+        "\\bar x",
+        "Rata-rata sampel."
+      ],
+      [
+        "5",
+        "Pembagi pada pecahan adalah jumlah pengamatan, sedangkan hasil akhir 5 adalah rata-ratanya."
+      ]
+    ],
+    "30\\times10+70\\times6=720": [
+      [
+        "30,\\ 70",
+        "Unit terjual di kedua kios."
+      ],
+      [
+        "10,\\ 6",
+        "Harga di kedua kios, dalam ribu rupiah per unit."
+      ],
+      [
+        "720",
+        "Total penjualan dalam ribu rupiah."
+      ]
+    ],
+    "\\bar x_w=\\frac{720}{100}=7{,}2": [
+      [
+        "\\bar x_w",
+        "Rata-rata harga per unit dengan jumlah unit terjual sebagai bobot."
+      ],
+      [
+        "720,\\ 100",
+        "Pendapatan dalam ribu rupiah dan total unit terjual."
+      ]
+    ],
+    "10+\\frac{10-4}{10}\\times10=16": [
+      [
+        "10",
+        "Angka pertama adalah batas bawah kelas median. Pembagi dan faktor pengali menunjukkan frekuensi kelas median dan lebarnya."
+      ],
+      [
+        "10-4",
+        "Posisi median dikurangi frekuensi sebelum kelas median."
+      ]
+    ],
+    "10+\\frac{6}{6+4}\\times10=16": [
+      [
+        "6,\\ 4",
+        "Selisih frekuensi kelas modal dari kelas sebelumnya dan sesudahnya."
+      ],
+      [
+        "10",
+        "Batas bawah dan lebar kelas modal, kebetulan sama."
+      ]
+    ],
+    "P_{80}\\approx20+\\frac{16-14}{6}\\times10\\approx23{,}33": [
+      [
+        "P_{80}",
+        "Taksiran persentil ke-80."
+      ],
+      [
+        "20,\\ 10",
+        "Batas bawah dan lebar kelas persentil."
+      ],
+      [
+        "16-14,\\ 6",
+        "Posisi relatif di dalam kelas dan frekuensi kelas itu."
+      ]
+    ],
+    "1{,}25\\times0{,}80\\times1{,}44=1{,}44": [
+      [
+        "1{,}25,\\ 0{,}80,\\ 1{,}44",
+        "Faktor perubahan pada tiga periode."
+      ],
+      [
+        "1{,}44",
+        "Hasil kali di sebelah kanan adalah faktor perubahan kumulatif."
+      ]
+    ],
+    "\\sqrt[3]{1{,}44}-1\\approx12{,}92\\,\\%": [
+      [
+        "\\sqrt[3]{1{,}44}",
+        "Faktor pertumbuhan tahunan yang jika dikalikan tiga kali menghasilkan 1,44."
+      ],
+      [
+        "-1",
+        "Mengubah faktor pertumbuhan menjadi laju pertumbuhan."
+      ]
+    ],
+    "\\bar x=\\frac{60}{5}=12": [
+      [
+        "\\bar x",
+        "Rata-rata pengeluaran."
+      ],
+      [
+        "60,\\ 5",
+        "Jumlah pengeluaran dan banyaknya pengamatan."
+      ]
+    ],
+    "k=(n+1)p": [
+      [
+        "k",
+        "Posisi kuartil eksklusif dalam data terurut."
+      ],
+      [
+        "n",
+        "Jumlah nilai numerik."
+      ],
+      [
+        "p",
+        "Proporsi kuartil, yaitu 0,25 untuk Q₁ dan 0,75 untuk Q₃."
+      ]
+    ],
+    "Q_p=x_{(j)}+(k-j)\\bigl(x_{(j+1)}-x_{(j)}\\bigr)": [
+      [
+        "Q_p",
+        "Kuartil eksklusif pada proporsi p."
+      ],
+      [
+        "k",
+        "Posisi kuartil yang jatuh di antara dua pengamatan."
+      ],
+      [
+        "j",
+        "Posisi bilangan bulat tepat di bawah k."
+      ],
+      [
+        "x_{(j)},\\ x_{(j+1)}",
+        "Nilai data terurut pada dua posisi yang mengapit k."
+      ]
+    ]
+  },
+  "penyebaran": {
+    "R=x_{\\max}-x_{\\min},\\qquad \\mathrm{IQR}=Q_3-Q_1": [
+      [
+        "R",
+        "Rentang seluruh data."
+      ],
+      [
+        "x_{\\max},\\ x_{\\min}",
+        "Nilai terbesar dan terkecil."
+      ],
+      [
+        "\\mathrm{IQR}",
+        "Rentang antarkuartil."
+      ],
+      [
+        "Q_3,\\ Q_1",
+        "Kuartil ketiga dan kuartil pertama."
+      ]
+    ],
+    "\\mathrm{SAR}=\\frac{1}{n}\\sum_{i=1}^{n}\\lvert x_i-\\bar x\\rvert": [
+      [
+        "\\mathrm{SAR}",
+        "Simpangan absolut rata-rata terhadap mean."
+      ],
+      [
+        "x_i,\\ \\bar x",
+        "Nilai pengamatan ke-i dan rata-rata sampel."
+      ],
+      [
+        "n",
+        "Banyaknya pengamatan."
+      ],
+      [
+        "\\lvert x_i-\\bar x\\rvert",
+        "Jarak nilai ke-i dari rata-rata, tanpa tanda negatif."
+      ]
+    ],
+    "\\sigma^2=\\frac{\\sum_{i=1}^{N}(x_i-\\mu)^2}{N}": [
+      [
+        "\\sigma^2",
+        "Varians populasi."
+      ],
+      [
+        "x_i",
+        "Nilai anggota populasi ke-i."
+      ],
+      [
+        "\\mu",
+        "Rata-rata populasi."
+      ],
+      [
+        "N",
+        "Ukuran populasi."
+      ]
+    ],
+    "s^2=\\frac{\\sum_{i=1}^{n}(x_i-\\bar x)^2}{n-1}": [
+      [
+        "s^2",
+        "Varians sampel."
+      ],
+      [
+        "x_i,\\ \\bar x",
+        "Nilai sampel ke-i dan rata-rata sampel."
+      ],
+      [
+        "n",
+        "Ukuran sampel."
+      ],
+      [
+        "n-1",
+        "Pembagi untuk penduga varians populasi dari sampel."
+      ]
+    ],
+    "\\mathrm{CV}=\\frac{s}{\\bar x}\\times100\\,\\%": [
+      [
+        "\\mathrm{CV}",
+        "Koefisien variasi dalam persen."
+      ],
+      [
+        "s",
+        "Simpangan baku sampel."
+      ],
+      [
+        "\\bar x",
+        "Rata-rata sampel, yang harus positif dan bermakna pada skala rasio."
+      ]
+    ],
+    "s_{\\mathrm{kelompok}}^2\\approx\\frac{\\sum_i f_i(m_i-\\bar x)^2}{\\sum_i f_i-1}": [
+      [
+        "s_{\\mathrm{kelompok}}^2",
+        "Perkiraan varians sampel dari data berkelompok."
+      ],
+      [
+        "f_i,\\ m_i",
+        "Frekuensi dan titik tengah kelas ke-i."
+      ],
+      [
+        "\\bar x",
+        "Perkiraan rata-rata data berkelompok."
+      ],
+      [
+        "\\sum_i f_i-1",
+        "Jumlah pengamatan dikurangi satu."
+      ]
+    ],
+    "m_k=\\frac{\\sum_i(x_i-\\bar x)^k}{n},\\qquad g_1=\\frac{m_3}{m_2^{3/2}}": [
+      [
+        "m_k",
+        "Momen pusat sampel ke-k dengan pembagi n."
+      ],
+      [
+        "x_i,\\ \\bar x",
+        "Nilai sampel ke-i dan mean sampel."
+      ],
+      [
+        "k,\\ n",
+        "Pangkat deviasi dan jumlah pengamatan."
+      ],
+      [
+        "m_2,\\ m_3",
+        "Momen pusat kedua dan ketiga."
+      ],
+      [
+        "g_1",
+        "Koefisien kemencengan berdasarkan momen."
+      ]
+    ],
+    "\\beta_2=\\frac{m_4}{m_2^2},\\qquad g_2=\\beta_2-3": [
+      [
+        "\\beta_2",
+        "Kurtosis momen, dengan acuan normal bernilai 3."
+      ],
+      [
+        "m_4,\\ m_2",
+        "Momen pusat keempat dan kedua."
+      ],
+      [
+        "g_2",
+        "Excess kurtosis, yaitu selisih kurtosis dari acuan normal."
+      ]
+    ],
+    "R=10-2=8": [
+      [
+        "R",
+        "Rentang data."
+      ],
+      [
+        "10,\\ 2",
+        "Nilai maksimum dan minimum."
+      ]
+    ],
+    "Q_3-Q_1=8-4=4": [
+      [
+        "Q_3,\\ Q_1",
+        "Kuartil ketiga 8 dan kuartil pertama 4."
+      ],
+      [
+        "4",
+        "Hasil akhir adalah rentang antarkuartil."
+      ]
+    ],
+    "4+0+4=8": [
+      [
+        "4,\\ 0,\\ 4",
+        "Kuadrat deviasi ketiga pengamatan dari mean 4."
+      ],
+      [
+        "8",
+        "Jumlah kuadrat deviasi."
+      ]
+    ],
+    "\\sigma^2=\\frac{8}{3}": [
+      [
+        "\\sigma^2",
+        "Varians populasi."
+      ],
+      [
+        "8,\\ 3",
+        "Jumlah kuadrat deviasi dan banyaknya nilai populasi."
+      ]
+    ],
+    "\\sigma\\approx1{,}63": [
+      [
+        "\\sigma",
+        "Simpangan baku populasi, yaitu akar dari 8/3."
+      ]
+    ],
+    "s^2=\\frac82=4": [
+      [
+        "s^2",
+        "Varians sampel."
+      ],
+      [
+        "8,\\ 2",
+        "Jumlah kuadrat deviasi dan pembagi n−1."
+      ]
+    ],
+    "s=2": [
+      [
+        "s",
+        "Simpangan baku sampel, yaitu akar dari varians 4."
+      ]
+    ],
+    "\\frac4{20}=20\\,\\%": [
+      [
+        "4,\\ 20",
+        "Simpangan baku dan mean lini pertama."
+      ],
+      [
+        "20\\,\\%",
+        "Koefisien variasi lini pertama."
+      ]
+    ],
+    "\\frac8{50}=16\\,\\%": [
+      [
+        "8,\\ 50",
+        "Simpangan baku dan mean lini kedua."
+      ],
+      [
+        "16\\,\\%",
+        "Koefisien variasi lini kedua."
+      ]
+    ],
+    "s^2\\approx\\frac{200}{3}\\approx66{,}67": [
+      [
+        "s^2",
+        "Perkiraan varians sampel berkelompok."
+      ],
+      [
+        "200,\\ 3",
+        "Jumlah kuadrat deviasi tertimbang dan pembagi n−1."
+      ]
+    ],
+    "m_2=\\frac{200}{4}=50": [
+      [
+        "m_2",
+        "Momen pusat kedua."
+      ],
+      [
+        "200,\\ 4",
+        "Jumlah kuadrat deviasi berbobot dan banyak pengamatan."
+      ]
+    ],
+    "m_3=0": [
+      [
+        "m_3",
+        "Momen pusat ketiga, nol karena deviasi berpangkat tiga saling meniadakan."
+      ]
+    ],
+    "g_1=0": [
+      [
+        "g_1",
+        "Kemencengan berdasarkan momen, bernilai nol pada data ini."
+      ]
+    ],
+    "m_4=\\frac{10\\,000+10\\,000}{4}=5\\,000": [
+      [
+        "m_4",
+        "Momen pusat keempat."
+      ],
+      [
+        "10\\,000,\\ 4",
+        "Kuadrat dari deviasi kuadrat untuk masing-masing titik ekstrem dan jumlah pengamatan."
+      ]
+    ],
+    "\\beta_2=\\frac{5\\,000}{2\\,500}=2": [
+      [
+        "\\beta_2",
+        "Kurtosis momen."
+      ],
+      [
+        "5\\,000,\\ 2\\,500",
+        "Momen pusat keempat dan kuadrat dari momen pusat kedua."
+      ]
+    ],
+    "z_i=\\frac{x_i-\\bar x}{s}": [
+      [
+        "z_i",
+        "Skor standar pengamatan ke-i."
+      ],
+      [
+        "x_i",
+        "Nilai pengamatan ke-i."
+      ],
+      [
+        "\\bar x,\\ s",
+        "Rata-rata dan simpangan baku sampel."
+      ]
+    ],
+    "\\lvert z_i\\rvert>c": [
+      [
+        "\\lvert z_i\\rvert",
+        "Jarak pengamatan ke-i dari mean dalam satuan simpangan baku."
+      ],
+      [
+        "c",
+        "Ambang pencilan yang ditetapkan, yaitu 3 pada kedua paket."
+      ]
+    ],
+    "\\mathrm{SKEW}=\\frac{n}{(n-1)(n-2)}\\sum_{i=1}^{n}\\left(\\frac{x_i-\\bar x}{s}\\right)^3": [
+      [
+        "\\mathrm{SKEW}",
+        "Estimasi kemencengan dengan penyesuaian sampel."
+      ],
+      [
+        "n",
+        "Jumlah nilai numerik dalam sampel, minimal tiga."
+      ],
+      [
+        "x_i",
+        "Nilai pengamatan ke-i."
+      ],
+      [
+        "\\bar x,\\ s",
+        "Rata-rata dan simpangan baku sampel."
+      ]
+    ],
+    "\\mathrm{KURT}=\\frac{n(n+1)}{(n-1)(n-2)(n-3)}\\sum_{i=1}^{n}\\left(\\frac{x_i-\\bar x}{s}\\right)^4-\\frac{3(n-1)^2}{(n-2)(n-3)}": [
+      [
+        "\\mathrm{KURT}",
+        "Estimasi excess kurtosis dengan penyesuaian sampel."
+      ],
+      [
+        "n",
+        "Jumlah nilai numerik dalam sampel, minimal empat."
+      ],
+      [
+        "x_i",
+        "Nilai pengamatan ke-i."
+      ],
+      [
+        "\\bar x,\\ s",
+        "Rata-rata dan simpangan baku sampel."
+      ]
+    ]
+  },
+  "indeks": {
+    "I_{\\mathrm{harga}}=100\\,\\frac{p_t}{p_0}": [
+      [
+        "I_{\\mathrm{harga}}",
+        "Indeks harga satu barang dengan periode dasar 100."
+      ],
+      [
+        "p_t",
+        "Harga barang pada periode yang dibandingkan."
+      ],
+      [
+        "p_0",
+        "Harga barang pada periode dasar."
+      ]
+    ],
+    "I_{\\mathrm{agregatif}}=100\\,\\frac{\\sum_i p_{ti}}{\\sum_i p_{0i}}": [
+      [
+        "I_{\\mathrm{agregatif}}",
+        "Indeks harga agregatif sederhana."
+      ],
+      [
+        "p_{ti},\\ p_{0i}",
+        "Harga barang ke-i pada periode t dan periode dasar."
+      ],
+      [
+        "i",
+        "Indeks barang yang dijumlahkan."
+      ]
+    ],
+    "L_p=100\\,\\frac{\\sum_i p_{ti}q_{0i}}{\\sum_i p_{0i}q_{0i}}": [
+      [
+        "L_p",
+        "Indeks harga Laspeyres."
+      ],
+      [
+        "p_{ti},\\ p_{0i}",
+        "Harga barang ke-i pada periode t dan periode dasar."
+      ],
+      [
+        "q_{0i}",
+        "Kuantitas barang ke-i pada periode dasar, dipakai sebagai bobot kedua harga."
+      ]
+    ],
+    "P_p=100\\,\\frac{\\sum_i p_{ti}q_{ti}}{\\sum_i p_{0i}q_{ti}}": [
+      [
+        "P_p",
+        "Indeks harga Paasche."
+      ],
+      [
+        "p_{ti},\\ p_{0i}",
+        "Harga barang ke-i pada periode t dan periode dasar."
+      ],
+      [
+        "q_{ti}",
+        "Kuantitas barang ke-i pada periode t, dipakai sebagai bobot kedua harga."
+      ]
+    ],
+    "F_p=\\sqrt{L_pP_p}": [
+      [
+        "F_p",
+        "Indeks harga Fisher."
+      ],
+      [
+        "L_p,\\ P_p",
+        "Indeks harga Laspeyres dan Paasche pada basis yang sama."
+      ]
+    ],
+    "I_{\\mathrm{nilai}}=100\\,\\frac{\\sum_i p_{ti}q_{ti}}{\\sum_i p_{0i}q_{0i}}": [
+      [
+        "I_{\\mathrm{nilai}}",
+        "Indeks perubahan nilai transaksi total."
+      ],
+      [
+        "p_{ti},\\ q_{ti}",
+        "Harga dan kuantitas barang ke-i pada periode t."
+      ],
+      [
+        "p_{0i},\\ q_{0i}",
+        "Harga dan kuantitas barang ke-i pada periode dasar."
+      ]
+    ],
+    "I_{0\\to t}=100\\prod_{k=1}^{t}\\frac{I_{k-1\\to k}}{100}": [
+      [
+        "I_{0\\to t}",
+        "Indeks rantai dari periode dasar hingga periode t."
+      ],
+      [
+        "I_{k-1\\to k}",
+        "Indeks dari periode sebelumnya ke periode k, berbasis 100."
+      ],
+      [
+        "k,\\ t",
+        "Indeks mata rantai dan periode terakhir."
+      ],
+      [
+        "\\prod",
+        "Mengalikan faktor perubahan tiap mata rantai."
+      ]
+    ],
+    "I_t^{\\mathrm{baru}}=100\\,\\frac{I_t}{I_b}": [
+      [
+        "I_t^{\\mathrm{baru}}",
+        "Nilai indeks periode t setelah perubahan periode dasar."
+      ],
+      [
+        "I_t",
+        "Indeks periode t pada basis lama."
+      ],
+      [
+        "I_b",
+        "Indeks periode dasar baru b, masih dinyatakan pada basis lama."
+      ]
+    ],
+    "\\text{Upah nyata}=\\frac{\\text{upah nominal}}{\\mathrm{IHK}/100}": [
+      [
+        "!Upah nyata",
+        "Daya beli upah yang dinyatakan dalam harga periode dasar."
+      ],
+      [
+        "!Upah nominal",
+        "Jumlah uang yang dibayarkan pada periode yang diukur."
+      ],
+      [
+        "\\mathrm{IHK}/100",
+        "Faktor tingkat harga konsumen relatif terhadap periode dasar."
+      ]
+    ],
+    "L_q=100\\,\\frac{\\sum_i p_{0i}q_{ti}}{\\sum_i p_{0i}q_{0i}}": [
+      [
+        "L_q",
+        "Indeks kuantitas Laspeyres."
+      ],
+      [
+        "q_{ti},\\ q_{0i}",
+        "Kuantitas barang ke-i pada periode t dan periode dasar."
+      ],
+      [
+        "p_{0i}",
+        "Harga barang ke-i pada periode dasar, dipakai sebagai bobot kedua kuantitas."
+      ]
+    ],
+    "P_q=100\\,\\frac{\\sum_i p_{ti}q_{ti}}{\\sum_i p_{ti}q_{0i}}": [
+      [
+        "P_q",
+        "Indeks kuantitas Paasche."
+      ],
+      [
+        "q_{ti},\\ q_{0i}",
+        "Kuantitas barang ke-i pada periode t dan periode dasar."
+      ],
+      [
+        "p_{ti}",
+        "Harga barang ke-i pada periode t, dipakai sebagai bobot kedua kuantitas."
+      ]
+    ],
+    "F_q=\\sqrt{L_qP_q}": [
+      [
+        "F_q",
+        "Indeks kuantitas Fisher."
+      ],
+      [
+        "L_q,\\ P_q",
+        "Indeks kuantitas Laspeyres dan Paasche pada basis yang sama."
+      ]
+    ],
+    "I=100\\,\\frac{12\\,000}{10\\,000}=120": [
+      [
+        "I",
+        "Indeks harga barang dengan dasar 100."
+      ],
+      [
+        "12\\,000,\\ 10\\,000",
+        "Harga kini dan harga periode dasar, dalam rupiah."
+      ]
+    ],
+    "\\frac{120-100}{100}=20\\,\\%": [
+      [
+        "120,\\ 100",
+        "Indeks harga kini dan indeks tahun dasar."
+      ],
+      [
+        "20\\,\\%",
+        "Kenaikan relatif harga terhadap periode dasar."
+      ]
+    ],
+    "I=100\\times1{,}10\\times1{,}20=132": [
+      [
+        "I",
+        "Indeks harga konsumen akhir."
+      ],
+      [
+        "1{,}10,\\ 1{,}20",
+        "Faktor kenaikan harga pada dua mata rantai."
+      ]
+    ],
+    "\\frac{3\\,960\\,000}{1{,}32}=3\\,000\\,000": [
+      [
+        "3\\,960\\,000",
+        "Upah nominal dalam rupiah."
+      ],
+      [
+        "1{,}32",
+        "IHK 132 dibagi 100 sebagai faktor deflasi."
+      ]
+    ],
+    "L_p=100\\,\\frac{92}{80}=115": [
+      [
+        "L_p",
+        "Indeks harga Laspeyres."
+      ],
+      [
+        "92,\\ 80",
+        "Biaya keranjang lama pada harga kini dan harga dasar."
+      ]
+    ],
+    "P_p=100\\,\\frac{102}{90}\\approx113{,}33": [
+      [
+        "P_p",
+        "Indeks harga Paasche."
+      ],
+      [
+        "102,\\ 90",
+        "Biaya keranjang kini pada harga kini dan harga dasar."
+      ]
+    ],
+    "F_p=\\sqrt{L_pP_p}\\approx114{,}16": [
+      [
+        "F_p",
+        "Indeks harga Fisher."
+      ],
+      [
+        "L_p,\\ P_p",
+        "Indeks harga Laspeyres dan Paasche yang dikalikan sebelum diambil akar."
+      ]
+    ],
+    "L_q=100\\,\\frac{90}{80}=112{,}50": [
+      [
+        "L_q",
+        "Indeks kuantitas Laspeyres."
+      ],
+      [
+        "90,\\ 80",
+        "Nilai keranjang kini dan lama bila dihargai dengan harga dasar."
+      ]
+    ],
+    "P_q=100\\,\\frac{102}{92}\\approx110{,}87": [
+      [
+        "P_q",
+        "Indeks kuantitas Paasche."
+      ],
+      [
+        "102,\\ 92",
+        "Nilai keranjang kini dan lama bila dihargai dengan harga kini."
+      ]
+    ],
+    "F_q=\\sqrt{L_qP_q}\\approx111{,}68": [
+      [
+        "F_q",
+        "Indeks kuantitas Fisher."
+      ],
+      [
+        "L_q,\\ P_q",
+        "Indeks kuantitas Laspeyres dan Paasche."
+      ]
+    ],
+    "100\\,\\frac{F_p}{100}\\,\\frac{F_q}{100}=100\\,\\frac{102}{80}=127{,}50": [
+      [
+        "F_p,\\ F_q",
+        "Indeks Fisher harga dan kuantitas."
+      ],
+      [
+        "102,\\ 80",
+        "Nilai transaksi pada periode kini dan periode dasar."
+      ],
+      [
+        "127{,}50",
+        "Indeks nilai dengan dasar 100."
+      ]
+    ]
+  },
+  "peramalan": {
+    "Y_t=T_t+S_t+C_t+e_t": [
+      [
+        "Y_t",
+        "Nilai aktual pada periode t."
+      ],
+      [
+        "T_t",
+        "Besaran tren pada periode t."
+      ],
+      [
+        "S_t",
+        "Komponen musiman."
+      ],
+      [
+        "C_t",
+        "Komponen siklus."
+      ],
+      [
+        "e_t",
+        "Komponen tak teratur."
+      ],
+      [
+        "t",
+        "Indeks waktu."
+      ]
+    ],
+    "Y_t=T_tS_tC_tE_t": [
+      [
+        "Y_t",
+        "Nilai aktual pada periode t."
+      ],
+      [
+        "T_t",
+        "Komponen tren."
+      ],
+      [
+        "S_t,\\ C_t",
+        "Faktor musiman dan faktor siklus."
+      ],
+      [
+        "E_t",
+        "Faktor tak teratur."
+      ],
+      [
+        "t",
+        "Indeks waktu."
+      ]
+    ],
+    "b=\\frac{\\bar Y_2-\\bar Y_1}{\\bar t_2-\\bar t_1},\\qquad a=\\bar Y_1-b\\bar t_1": [
+      [
+        "b",
+        "Kemiringan garis tren per satu periode."
+      ],
+      [
+        "a",
+        "Intersep garis tren pada waktu nol."
+      ],
+      [
+        "\\bar Y_1,\\ \\bar Y_2",
+        "Rata-rata nilai bagian pertama dan kedua deret."
+      ],
+      [
+        "\\bar t_1,\\ \\bar t_2",
+        "Rata-rata waktu pada kedua bagian deret."
+      ]
+    ],
+    "F_{t+1}=\\frac{Y_t+Y_{t-1}+\\cdots+Y_{t-m+1}}{m}": [
+      [
+        "F_{t+1}",
+        "Ramalan satu periode ke depan."
+      ],
+      [
+        "Y_t,\\ldots,Y_{t-m+1}",
+        "Nilai aktual dari m periode terakhir."
+      ],
+      [
+        "m",
+        "Banyaknya periode dalam jendela rata-rata bergerak."
+      ]
+    ],
+    "\\widehat Y_t=a+bt,\\qquad a=\\bar Y-b\\bar t": [
+      [
+        "\\widehat Y_t",
+        "Nilai tren atau ramalan pada periode t."
+      ],
+      [
+        "a,\\ b",
+        "Intersep dan kemiringan per periode."
+      ],
+      [
+        "t,\\ \\bar t",
+        "Indeks waktu dan rata-rata indeks waktu."
+      ],
+      [
+        "\\bar Y",
+        "Rata-rata nilai aktual."
+      ]
+    ],
+    "b=\\frac{\\sum_t(t-\\bar t)(Y_t-\\bar Y)}{\\sum_t(t-\\bar t)^2}": [
+      [
+        "b",
+        "Kemiringan garis kuadrat terkecil."
+      ],
+      [
+        "Y_t,\\ \\bar Y",
+        "Nilai aktual pada periode t dan rata-rata seluruh nilai aktual."
+      ],
+      [
+        "t,\\ \\bar t",
+        "Indeks waktu dan rata-ratanya."
+      ],
+      [
+        "\\sum_t",
+        "Menjumlahkan seluruh periode yang dipakai untuk menaksir tren."
+      ]
+    ],
+    "S_j=\\frac{\\bar r_j}{\\frac{1}{m}\\sum_{k=1}^{m}\\bar r_k}": [
+      [
+        "S_j",
+        "Faktor musiman untuk musim ke-j dengan rata-rata keseluruhan 1."
+      ],
+      [
+        "\\bar r_j",
+        "Rata-rata rasio nilai aktual terhadap tren pada musim j."
+      ],
+      [
+        "m",
+        "Banyaknya musim dalam satu siklus kalender."
+      ],
+      [
+        "k",
+        "Indeks musim dalam penjumlahan pembagi."
+      ]
+    ],
+    "Y_{t,\\mathrm{bebas\\ musim}}=\\frac{Y_t}{S_j}": [
+      [
+        "Y_{t,\\mathrm{bebas\\ musim}}",
+        "Nilai periode t setelah penyesuaian musiman."
+      ],
+      [
+        "Y_t",
+        "Nilai aktual periode t."
+      ],
+      [
+        "S_j",
+        "Faktor musiman untuk musim j yang memuat periode t."
+      ]
+    ],
+    "\\mathrm{MAE}=\\frac{\\sum_t\\lvert Y_t-\\widehat Y_t\\rvert}{n}": [
+      [
+        "\\mathrm{MAE}",
+        "Rata-rata besar kesalahan ramalan dalam satuan data."
+      ],
+      [
+        "Y_t,\\ \\widehat Y_t",
+        "Nilai aktual dan ramalan pada periode t."
+      ],
+      [
+        "n",
+        "Banyaknya periode evaluasi."
+      ],
+      [
+        "\\lvert\\cdot\\rvert",
+        "Mengambil besar kesalahan tanpa tandanya."
+      ]
+    ],
+    "\\mathrm{RMSE}=\\sqrt{\\frac{\\sum_t(Y_t-\\widehat Y_t)^2}{n}}": [
+      [
+        "\\mathrm{RMSE}",
+        "Akar rata-rata kuadrat kesalahan, dalam satuan data."
+      ],
+      [
+        "Y_t,\\ \\widehat Y_t",
+        "Nilai aktual dan ramalan pada periode t."
+      ],
+      [
+        "n",
+        "Banyaknya periode evaluasi."
+      ]
+    ],
+    "F_4=\\frac{12+15+18}{3}=15": [
+      [
+        "F_4",
+        "Ramalan periode keempat."
+      ],
+      [
+        "12,\\ 15,\\ 18",
+        "Nilai aktual pada tiga periode sebelumnya."
+      ]
+    ],
+    "b=\\frac{16-10}{5-2}=2": [
+      [
+        "b",
+        "Kemiringan garis tren."
+      ],
+      [
+        "16-10,\\ 5-2",
+        "Selisih mean kedua bagian deret dan jarak periode tengahnya."
+      ]
+    ],
+    "a=10-2\\times2=6": [
+      [
+        "a",
+        "Intersep garis tren."
+      ],
+      [
+        "10,\\ 2\\times2",
+        "Mean bagian pertama dan hasil kali kemiringan dengan waktu tengah bagian pertama."
+      ]
+    ],
+    "\\hat Y_7=6+2\\times7=20": [
+      [
+        "\\hat Y_7",
+        "Ramalan untuk periode ketujuh."
+      ],
+      [
+        "6,\\ 2",
+        "Intersep dan kenaikan tren per periode."
+      ]
+    ],
+    "b=\\frac75=1{,}4": [
+      [
+        "b",
+        "Kemiringan garis kuadrat terkecil."
+      ],
+      [
+        "7,\\ 5",
+        "Jumlah hasil kali deviasi dan jumlah kuadrat deviasi waktu."
+      ]
+    ],
+    "a=5-1{,}4\\times2{,}5=1{,}5": [
+      [
+        "a",
+        "Intersep garis kuadrat terkecil."
+      ],
+      [
+        "5,\\ 1{,}4,\\ 2{,}5",
+        "Rata-rata penjualan, kemiringan, dan rata-rata indeks waktu."
+      ]
+    ],
+    "\\hat Y_5=1{,}5+1{,}4\\times5=8{,}5": [
+      [
+        "\\hat Y_5",
+        "Ramalan untuk periode kelima."
+      ],
+      [
+        "1{,}5,\\ 1{,}4",
+        "Intersep dan kenaikan tren per periode."
+      ]
+    ],
+    "S_3=\\frac{1{,}14}{0{,}95}=1{,}20": [
+      [
+        "S_3",
+        "Faktor musiman kuartal ketiga."
+      ],
+      [
+        "1{,}14,\\ 0{,}95",
+        "Rata-rata rasio Q3 dan rata-rata rasio keempat kuartal."
+      ]
+    ],
+    "\\hat Y=200\\times1{,}20=240": [
+      [
+        "\\hat Y",
+        "Ramalan sesudah penyesuaian musiman."
+      ],
+      [
+        "200,\\ 1{,}20",
+        "Nilai tren dan faktor musiman Q3."
+      ]
+    ],
+    "\\mathrm{MAE}=\\frac{15+10}{2}=12{,}50": [
+      [
+        "\\mathrm{MAE}",
+        "Rata-rata galat absolut."
+      ],
+      [
+        "15,\\ 10,\\ 2",
+        "Besar galat pada dua periode serta jumlah periode uji."
+      ]
+    ],
+    "\\mathrm{RMSE}=\\sqrt{\\frac{225+100}{2}}\\approx12{,}75": [
+      [
+        "\\mathrm{RMSE}",
+        "Akar rata-rata kuadrat galat."
+      ],
+      [
+        "225,\\ 100",
+        "Kuadrat galat dari dua periode uji."
+      ]
+    ],
+    "R^2_{\\mathrm{tren}}=r_{t,Y}^{\\,2}": [
+      [
+        "R^2_{\\mathrm{tren}}",
+        "Koefisien determinasi garis tren linear dengan intersep."
+      ],
+      [
+        "r_{t,Y}",
+        "Korelasi Pearson antara indeks waktu dan nilai aktual Y."
+      ],
+      [
+        "t",
+        "Indeks waktu, yaitu 1 sampai 11 untuk data 2016–2026 pada paket."
+      ]
+    ]
+  },
+  "probabilitas": {
+    "P(A)=\\frac{\\lvert A\\rvert}{\\lvert\\Omega\\rvert}\\quad\\text{(hasil setara peluang)}": [
+      [
+        "P(A)",
+        "Peluang terjadinya A."
+      ],
+      [
+        "A",
+        "Himpunan hasil yang memenuhi kejadian yang dicari."
+      ],
+      [
+        "\\Omega",
+        "Ruang sampel, yaitu himpunan seluruh hasil."
+      ],
+      [
+        "\\lvert A\\rvert,\\ \\lvert\\Omega\\rvert",
+        "Banyaknya hasil dalam kejadian A dan ruang sampel."
+      ]
+    ],
+    "P(A^{c})=1-P(A)": [
+      [
+        "A^c",
+        "Komplemen A, yaitu seluruh hasil di luar A."
+      ],
+      [
+        "P(A^c),\\ P(A)",
+        "Peluang komplemen dan peluang kejadian A."
+      ]
+    ],
+    "P(A\\cup B)=P(A)+P(B)-P(A\\cap B)": [
+      [
+        "A,\\ B",
+        "Dua kejadian di ruang sampel yang sama."
+      ],
+      [
+        "A\\cup B",
+        "Gabungan, yaitu minimal satu kejadian terjadi."
+      ],
+      [
+        "A\\cap B",
+        "Irisan, yaitu kedua kejadian terjadi."
+      ],
+      [
+        "P",
+        "Notasi peluang untuk kejadian di dalam kurung."
+      ]
+    ],
+    "P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)},\\qquad P(B)>0": [
+      [
+        "P(A\\mid B)",
+        "Peluang A dengan syarat B terjadi."
+      ],
+      [
+        "P(A\\cap B)",
+        "Peluang A dan B terjadi bersamaan."
+      ],
+      [
+        "P(B)",
+        "Peluang kejadian yang menjadi syarat dan harus positif."
+      ]
+    ],
+    "P(A\\cap B)=P(A\\mid B)\\,P(B)": [
+      [
+        "P(A\\cap B)",
+        "Peluang A dan B terjadi bersama."
+      ],
+      [
+        "P(A\\mid B)",
+        "Peluang A di antara hasil yang memenuhi B."
+      ],
+      [
+        "P(B)",
+        "Peluang kejadian B."
+      ]
+    ],
+    "P(A)=\\sum_i P(A\\mid B_i)\\,P(B_i)": [
+      [
+        "P(A)",
+        "Peluang total kejadian A."
+      ],
+      [
+        "B_i",
+        "Kelompok ke-i dalam partisi ruang sampel."
+      ],
+      [
+        "P(A\\mid B_i)",
+        "Peluang A di dalam kelompok ke-i."
+      ],
+      [
+        "P(B_i)",
+        "Peluang sebuah hasil berasal dari kelompok ke-i."
+      ]
+    ],
+    "P(B_j\\mid A)=\\frac{P(A\\mid B_j)\\,P(B_j)}{P(A)}": [
+      [
+        "P(B_j\\mid A)",
+        "Peluang kelompok ke-j setelah mengetahui A terjadi."
+      ],
+      [
+        "P(A\\mid B_j)",
+        "Peluang A jika hasil berasal dari kelompok ke-j."
+      ],
+      [
+        "P(B_j)",
+        "Peluang awal kelompok ke-j."
+      ],
+      [
+        "P(A)",
+        "Peluang total A, yang harus positif."
+      ]
+    ],
+    "{}_{n}P_r=\\frac{n!}{(n-r)!},\\qquad \\binom{n}{r}=\\frac{n!}{r!(n-r)!}": [
+      [
+        "{}_{n}P_r",
+        "Banyaknya susunan r objek dengan urutan diperhitungkan."
+      ],
+      [
+        "\\binom{n}{r}",
+        "Banyaknya pilihan r objek tanpa memperhitungkan urutan."
+      ],
+      [
+        "n,\\ r",
+        "Jumlah objek tersedia dan jumlah yang dipilih tanpa pengulangan."
+      ],
+      [
+        "\\mathord{!}",
+        "Faktorial, misalnya 3! sama dengan 3 × 2 × 1."
+      ]
+    ],
+    "P(X>4)=\\frac26=\\frac13": [
+      [
+        "X",
+        "Angka hasil lemparan dadu."
+      ],
+      [
+        "2,\\ 6",
+        "Banyak hasil di atas empat dan banyak hasil setara peluang."
+      ]
+    ],
+    "\\frac{60+40-25}{100}=0{,}75": [
+      [
+        "60,\\ 40",
+        "Konsumen yang memakai dompet digital dan kartu."
+      ],
+      [
+        "25,\\ 100",
+        "Konsumen yang memakai keduanya dan jumlah semua konsumen."
+      ]
+    ],
+    "\\frac{25}{40}=0{,}625": [
+      [
+        "25,\\ 40",
+        "Konsumen pemakai kedua metode dan seluruh pemakai kartu."
+      ],
+      [
+        "0{,}625",
+        "Peluang memakai dompet digital di antara pemakai kartu."
+      ]
+    ],
+    "\\binom{8}{3}=\\frac{8\\times7\\times6}{3\\times2\\times1}=56": [
+      [
+        "\\binom{8}{3}",
+        "Banyaknya pilihan tiga orang dari delapan tanpa membedakan urutan."
+      ],
+      [
+        "3\\times2\\times1",
+        "Banyak urutan dari tiga orang terpilih, dikeluarkan dari hitungan."
+      ]
+    ],
+    "P(8,3)=8\\times7\\times6=336": [
+      [
+        "P(8,3)",
+        "Banyaknya penempatan tiga jabatan berbeda dari delapan orang."
+      ],
+      [
+        "8,\\ 7,\\ 6",
+        "Banyak pilihan yang tersisa saat setiap jabatan diisi."
+      ]
+    ],
+    "0{,}70\\times0{,}02=0{,}014": [
+      [
+        "0{,}70,\\ 0{,}02",
+        "Bagian barang dari A dan peluang cacat di antara barang A."
+      ],
+      [
+        "0{,}014",
+        "Peluang barang berasal dari A sekaligus cacat."
+      ]
+    ],
+    "0{,}30\\times0{,}06=0{,}018": [
+      [
+        "0{,}30,\\ 0{,}06",
+        "Bagian barang dari B dan peluang cacat di antara barang B."
+      ],
+      [
+        "0{,}018",
+        "Peluang barang berasal dari B sekaligus cacat."
+      ]
+    ],
+    "0{,}014+0{,}018=0{,}032": [
+      [
+        "0{,}014,\\ 0{,}018",
+        "Sumbangan peluang cacat dari pemasok A dan B."
+      ],
+      [
+        "0{,}032",
+        "Peluang cacat total."
+      ]
+    ],
+    "P(B\\mid\\text{cacat})=\\frac{0{,}018}{0{,}032}=0{,}5625": [
+      [
+        "P(B\\mid\\text{cacat})",
+        "Peluang asal B setelah diketahui barang cacat."
+      ],
+      [
+        "0{,}018,\\ 0{,}032",
+        "Peluang gabungan B dan cacat, serta peluang cacat total."
+      ]
+    ]
+  },
+  "diskrit": {
+    "P(a\\le X\\le b)=F(b)-F(a-1)\\quad\\text{(batas bilangan bulat)}": [
+      [
+        "X",
+        "Peubah acak yang nilainya bilangan bulat."
+      ],
+      [
+        "a,\\ b",
+        "Batas bawah dan atas bilangan bulat, keduanya disertakan."
+      ],
+      [
+        "F(b),\\ F(a-1)",
+        "Peluang kumulatif hingga b dan hingga satu nilai sebelum a."
+      ]
+    ],
+    "\\mu=\\sum_x xp(x)": [
+      [
+        "\\mu",
+        "Nilai harapan peubah acak diskrit."
+      ],
+      [
+        "x",
+        "Salah satu nilai yang mungkin."
+      ],
+      [
+        "p(x)",
+        "Peluang peubah acak bernilai x."
+      ],
+      [
+        "\\sum_x",
+        "Menjumlahkan seluruh nilai x yang mungkin."
+      ]
+    ],
+    "\\sigma^2=\\sum_x x^2p(x)-\\mu^2,\\qquad \\sigma=\\sqrt{\\sigma^2}": [
+      [
+        "\\sigma^2,\\ \\sigma",
+        "Varians dan simpangan baku peubah acak."
+      ],
+      [
+        "x,\\ p(x)",
+        "Nilai yang mungkin dan peluangnya."
+      ],
+      [
+        "\\mu",
+        "Nilai harapan peubah acak."
+      ]
+    ],
+    "P(X=k)=\\binom{n}{k}p^k(1-p)^{n-k}": [
+      [
+        "X,\\ k",
+        "Hitungan sukses dan nilai hitungan yang ditanyakan."
+      ],
+      [
+        "n,\\ p",
+        "Jumlah percobaan dan peluang sukses per percobaan."
+      ],
+      [
+        "1-p",
+        "Peluang gagal per percobaan."
+      ],
+      [
+        "\\binom{n}{k}",
+        "Banyaknya cara menempatkan k sukses pada n percobaan."
+      ]
+    ],
+    "P(X=k)=\\frac{\\mathrm{e}^{-\\lambda}\\lambda^k}{k!}": [
+      [
+        "X,\\ k",
+        "Hitungan kejadian dan nilai hitungan yang ditanyakan."
+      ],
+      [
+        "\\lambda",
+        "Rata-rata jumlah kejadian dalam interval yang sama."
+      ],
+      [
+        "\\mathrm e",
+        "Basis logaritma natural."
+      ],
+      [
+        "k!",
+        "Faktorial jumlah kejadian."
+      ]
+    ],
+    "\\operatorname{E}(X)=\\operatorname{Var}(X)=\\lambda": [
+      [
+        "X",
+        "Hitungan kejadian yang mengikuti model Poisson."
+      ],
+      [
+        "\\operatorname{E}(X)",
+        "Nilai harapan hitungan."
+      ],
+      [
+        "\\operatorname{Var}(X)",
+        "Varians hitungan."
+      ],
+      [
+        "\\lambda",
+        "Rata-rata kejadian per interval, sekaligus variansnya."
+      ]
+    ],
+    "P(X=k)=\\frac{\\binom{K}{k}\\binom{N-K}{n-k}}{\\binom{N}{n}}": [
+      [
+        "X,\\ k",
+        "Hitungan sukses dalam sampel dan jumlah sukses yang ditanyakan."
+      ],
+      [
+        "N,\\ K",
+        "Ukuran populasi dan banyaknya unit sukses di populasi."
+      ],
+      [
+        "n",
+        "Jumlah unit yang diambil tanpa pengembalian."
+      ],
+      [
+        "\\binom{K}{k},\\ \\binom{N-K}{n-k}",
+        "Cara memilih bagian sukses dan bagian gagal."
+      ],
+      [
+        "\\binom{N}{n}",
+        "Seluruh cara memilih sampel berukuran n."
+      ]
+    ],
+    "\\mu=0\\times0{,}2+1\\times0{,}5+2\\times0{,}3=1{,}1": [
+      [
+        "\\mu",
+        "Nilai harapan X."
+      ],
+      [
+        "0,\\ 1,\\ 2",
+        "Nilai X yang mungkin, dikalikan peluang masing-masing 0,2, 0,5, dan 0,3."
+      ]
+    ],
+    "\\operatorname{E}(X^2)=1{,}7": [
+      [
+        "\\operatorname{E}(X^2)",
+        "Nilai harapan kuadrat X. Setiap nilai X dikuadratkan sebelum diberi bobot peluang."
+      ]
+    ],
+    "\\sigma^2=1{,}7-1{,}21=0{,}49": [
+      [
+        "\\sigma^2",
+        "Varians X."
+      ],
+      [
+        "1{,}7,\\ 1{,}21",
+        "Nilai harapan kuadrat X dan hasil kuadrat mean 1,1."
+      ]
+    ],
+    "\\sigma=\\sqrt{0{,}49}=0{,}7": [
+      [
+        "\\sigma",
+        "Simpangan baku X."
+      ],
+      [
+        "0{,}49",
+        "Varians X yang diambil akar kuadratnya."
+      ]
+    ],
+    "\\binom52=10": [
+      [
+        "\\binom{5}{2}",
+        "Jumlah cara menempatkan dua sukses pada lima percobaan."
+      ]
+    ],
+    "P(X=2)=10(0{,}20)^2(0{,}80)^3=0{,}2048": [
+      [
+        "X",
+        "Jumlah sukses dalam lima percobaan."
+      ],
+      [
+        "10",
+        "Banyaknya susunan yang memiliki dua sukses."
+      ],
+      [
+        "0{,}20,\\ 0{,}80",
+        "Peluang sukses dan gagal pada setiap percobaan."
+      ]
+    ],
+    "P(X\\ge3)=1-\\sum_{k=0}^{2}P(X=k)": [
+      [
+        "X",
+        "Jumlah kedatangan dalam satu interval."
+      ],
+      [
+        "k",
+        "Hitungan kedatangan yang dijumlahkan dari nol sampai dua."
+      ],
+      [
+        "P(X=k)",
+        "Peluang tepat k kedatangan."
+      ]
+    ],
+    "1-\\mathrm e^{-2}\\left(1+2+\\frac{2^2}{2!}\\right)=1-5\\mathrm e^{-2}\\approx0{,}3233": [
+      [
+        "2",
+        "Rata-rata kedatangan per interval dalam model Poisson."
+      ],
+      [
+        "\\mathrm e,\\ 2!",
+        "Basis eksponensial natural dan faktorial dua."
+      ],
+      [
+        "0{,}3233",
+        "Perkiraan peluang sedikitnya tiga kedatangan."
+      ]
+    ],
+    "\\binom{20}{4}=4\\,845": [
+      [
+        "\\binom{20}{4}",
+        "Banyak cara mengambil empat barang dari 20 tanpa urutan."
+      ]
+    ],
+    "\\binom{5}{2}\\binom{15}{2}=1\\,050": [
+      [
+        "\\binom{5}{2},\\ \\binom{15}{2}",
+        "Cara memilih dua barang cacat dan dua barang tidak cacat."
+      ]
+    ],
+    "\\binom{5}{3}\\binom{15}{1}=150": [
+      [
+        "\\binom{5}{3},\\ \\binom{15}{1}",
+        "Cara memilih tiga barang cacat dan satu barang tidak cacat."
+      ]
+    ],
+    "\\binom{5}{4}\\binom{15}{0}=5": [
+      [
+        "\\binom{5}{4},\\ \\binom{15}{0}",
+        "Cara memilih empat barang cacat dan tidak mengambil barang yang baik."
+      ]
+    ],
+    "P(X\\ge2)=\\frac{1\\,205}{4\\,845}\\approx0{,}2487": [
+      [
+        "X",
+        "Jumlah barang cacat yang terambil."
+      ],
+      [
+        "1\\,205,\\ 4\\,845",
+        "Banyak sampel dengan sedikitnya dua cacat dan banyak seluruh sampel."
+      ]
+    ],
+    "4\\times\\frac{5}{20}=1": [
+      [
+        "4,\\ \\frac{5}{20}",
+        "Banyak barang yang diambil dan proporsi cacat dalam populasi."
+      ],
+      [
+        "1",
+        "Rata-rata jumlah barang cacat dalam satu pengambilan."
+      ]
+    ],
+    "4\\times0{,}25\\times0{,}75\\times\\frac{16}{19}\\approx0{,}6316": [
+      [
+        "4,\\ 0{,}25,\\ 0{,}75",
+        "Banyak undian, proporsi cacat, dan proporsi barang baik."
+      ],
+      [
+        "\\frac{16}{19}",
+        "Koreksi varians untuk pengambilan tanpa pengembalian."
+      ]
+    ]
+  },
+  "normal": {
+    "f_X(x)=\\frac{1}{\\sigma\\sqrt{2\\pi}}\\exp\\!\\left(-\\frac{(x-\\mu)^2}{2\\sigma^2}\\right)": [
+      [
+        "f_X(x)",
+        "Tinggi kurva densitas normal pada nilai x."
+      ],
+      [
+        "X,\\ x",
+        "Peubah acak dan nilai yang sedang dinilai."
+      ],
+      [
+        "\\mu,\\ \\sigma",
+        "Mean dan simpangan baku distribusi, dengan simpangan baku positif."
+      ],
+      [
+        "\\pi,\\ \\exp",
+        "Konstanta pi dan fungsi eksponensial berbasis e."
+      ]
+    ],
+    "z=\\frac{x-\\mu}{\\sigma}": [
+      [
+        "z",
+        "Posisi x relatif terhadap mean dalam satuan simpangan baku."
+      ],
+      [
+        "x",
+        "Nilai yang distandarkan."
+      ],
+      [
+        "\\mu,\\ \\sigma",
+        "Mean dan simpangan baku distribusi normal."
+      ]
+    ],
+    "P(a\\le X\\le b)=\\Phi\\!\\left(\\frac{b-\\mu}{\\sigma}\\right)-\\Phi\\!\\left(\\frac{a-\\mu}{\\sigma}\\right)": [
+      [
+        "X",
+        "Peubah acak normal."
+      ],
+      [
+        "a,\\ b",
+        "Batas bawah dan batas atas interval."
+      ],
+      [
+        "\\mu,\\ \\sigma",
+        "Mean dan simpangan baku X."
+      ],
+      [
+        "\\Phi",
+        "Fungsi kumulatif normal baku, yaitu luas di kiri skor yang dimasukkan."
+      ]
+    ],
+    "x_p=\\mu+z_p\\sigma,\\qquad \\Phi(z_p)=p": [
+      [
+        "x_p",
+        "Batas nilai yang menyisakan peluang p di kirinya."
+      ],
+      [
+        "z_p",
+        "Skor baku yang menyisakan peluang p di kirinya."
+      ],
+      [
+        "\\mu,\\ \\sigma",
+        "Mean dan simpangan baku pada skala asal."
+      ],
+      [
+        "p,\\ \\Phi",
+        "Peluang kiri dan fungsi kumulatif normal baku."
+      ]
+    ],
+    "X\\sim\\operatorname{Bin}(n,p),\\qquad Y\\sim\\mathcal{N}\\!\\bigl(np,\\,np(1-p)\\bigr)": [
+      [
+        "X,\\ Y",
+        "Hitungan binomial dan peubah normal yang dipakai untuk mendekatinya."
+      ],
+      [
+        "n,\\ p",
+        "Jumlah percobaan dan peluang sukses per percobaan."
+      ],
+      [
+        "np,\\ np(1-p)",
+        "Mean dan varians pendekatan normal."
+      ],
+      [
+        "\\sim",
+        "Menyatakan bahwa peubah mengikuti distribusi di sebelah kanannya."
+      ]
+    ],
+    "P(a\\le X\\le b)\\approx P\\!\\left(a-\\tfrac12\\le Y\\le b+\\tfrac12\\right)": [
+      [
+        "X,\\ Y",
+        "Hitungan binomial dan pendekatan normalnya."
+      ],
+      [
+        "a,\\ b",
+        "Batas hitungan minimum dan maksimum yang disertakan."
+      ],
+      [
+        "\\tfrac12",
+        "Koreksi kontinuitas setengah unit pada tiap batas."
+      ]
+    ],
+    "z=\\frac{50-40}{5}=2": [
+      [
+        "z",
+        "Skor baku untuk waktu 50 menit."
+      ],
+      [
+        "50,\\ 40,\\ 5",
+        "Waktu yang dihitung, rata-rata waktu, dan simpangan baku, semuanya dalam menit."
+      ]
+    ],
+    "z_a=-1": [
+      [
+        "z_a",
+        "Skor baku pada batas bawah 85."
+      ]
+    ],
+    "z_b=1": [
+      [
+        "z_b",
+        "Skor baku pada batas atas 115."
+      ]
+    ],
+    "\\Phi(1)-\\Phi(-1)\\approx0{,}6827": [
+      [
+        "\\Phi(1),\\ \\Phi(-1)",
+        "Luas dari kiri kurva hingga skor 1 dan hingga skor −1. Selisihnya adalah luas di antara kedua skor."
+      ]
+    ],
+    "z_{0{,}95}\\approx1{,}645": [
+      [
+        "z_{0{,}95}",
+        "Skor normal baku yang menyisakan peluang 95% di kirinya."
+      ]
+    ],
+    "x_{0{,}95}\\approx500+1{,}645\\times80=631{,}6": [
+      [
+        "x_{0{,}95}",
+        "Persentil ke-95 pada skala pengeluaran."
+      ],
+      [
+        "500,\\ 80",
+        "Mean dan simpangan baku, keduanya dalam ribu rupiah."
+      ]
+    ],
+    "\\mu=36": [
+      [
+        "\\mu",
+        "Mean pendekatan normal untuk jumlah sukses, sama dengan 120 × 0,30."
+      ]
+    ],
+    "\\sigma=\\sqrt{25{,}2}\\approx5{,}020": [
+      [
+        "\\sigma",
+        "Simpangan baku pendekatan normal."
+      ],
+      [
+        "25{,}2",
+        "Varians binomial untuk 120 percobaan dengan peluang sukses 0,30."
+      ]
+    ],
+    "z_a=-0{,}896": [
+      [
+        "z_a",
+        "Skor baku untuk batas bawah setelah koreksi kontinuitas menjadi 31,5."
+      ]
+    ],
+    "z_b=1{,}693": [
+      [
+        "z_b",
+        "Skor baku untuk batas atas setelah koreksi kontinuitas menjadi 44,5."
+      ]
+    ],
+    "\\Phi(1{,}693)-\\Phi(-0{,}896)\\approx0{,}770": [
+      [
+        "\\Phi(1{,}693),\\ \\Phi(-0{,}896)",
+        "Luas kumulatif hingga batas atas dan batas bawah yang telah distandarkan."
+      ]
+    ]
+  },
+  "keputusan": {
+    "\\operatorname{EMV}(a)=\\sum_j p_j v(a,j)": [
+      [
+        "\\operatorname{EMV}(a)",
+        "Nilai harapan hasil untuk alternatif a."
+      ],
+      [
+        "p_j",
+        "Peluang keadaan ke-j."
+      ],
+      [
+        "v(a,j)",
+        "Hasil alternatif a jika keadaan j terjadi."
+      ],
+      [
+        "j",
+        "Indeks keadaan yang mungkin."
+      ]
+    ],
+    "\\operatorname{Regret}(a,j)=\\max_b v(b,j)-v(a,j)": [
+      [
+        "\\operatorname{Regret}(a,j)",
+        "Selisih hasil pilihan a dari hasil terbaik pada keadaan j."
+      ],
+      [
+        "v(a,j)",
+        "Hasil yang diperoleh dari pilihan a pada keadaan j."
+      ],
+      [
+        "\\max_b v(b,j)",
+        "Hasil tertinggi di antara semua alternatif b pada keadaan j."
+      ]
+    ],
+    "H(a)=\\alpha\\max_j v(a,j)+(1-\\alpha)\\min_j v(a,j)": [
+      [
+        "H(a)",
+        "Skor Hurwicz untuk alternatif a pada tabel laba."
+      ],
+      [
+        "\\alpha,\\ 1-\\alpha",
+        "Bobot hasil terbaik dan hasil terburuk."
+      ],
+      [
+        "\\max_j v(a,j),\\ \\min_j v(a,j)",
+        "Laba terbaik dan terburuk untuk alternatif a."
+      ]
+    ],
+    "\\operatorname{EVPI}=\\sum_j p_j\\max_a v(a,j)-\\max_a\\operatorname{EMV}(a)": [
+      [
+        "\\operatorname{EVPI}",
+        "Nilai harapan informasi sempurna."
+      ],
+      [
+        "p_j",
+        "Peluang keadaan j."
+      ],
+      [
+        "\\max_a v(a,j)",
+        "Hasil terbaik jika keadaan j diketahui sebelum memilih."
+      ],
+      [
+        "\\max_a\\operatorname{EMV}(a)",
+        "Nilai harapan terbaik ketika alternatif dipilih tanpa informasi sempurna."
+      ]
+    ],
+    "\\min(12,8)=8": [
+      [
+        "\\min",
+        "Mengambil laba terkecil dari dua kemungkinan stok kecil."
+      ],
+      [
+        "12,\\ 8",
+        "Laba stok kecil pada keadaan ramai dan sepi."
+      ]
+    ],
+    "\\min(25,-4)=-4": [
+      [
+        "\\min",
+        "Mengambil laba terkecil dari dua kemungkinan stok besar."
+      ],
+      [
+        "25,\\ -4",
+        "Laba stok besar pada keadaan ramai dan sepi."
+      ]
+    ],
+    "0{,}60\\times12+0{,}40\\times8=10{,}4": [
+      [
+        "0{,}60,\\ 0{,}40",
+        "Peluang ramai dan sepi."
+      ],
+      [
+        "12,\\ 8",
+        "Laba stok kecil pada kedua keadaan."
+      ]
+    ],
+    "0{,}60\\times25-0{,}40\\times4=13{,}4": [
+      [
+        "0{,}60,\\ 0{,}40",
+        "Peluang ramai dan sepi."
+      ],
+      [
+        "25,\\ -4",
+        "Laba atau rugi stok besar pada kedua keadaan."
+      ]
+    ],
+    "8+4p=-4+29p": [
+      [
+        "p",
+        "Peluang keadaan ramai."
+      ],
+      [
+        "8+4p,\\ -4+29p",
+        "Nilai harapan stok kecil dan stok besar."
+      ]
+    ],
+    "p=\\frac{12}{25}=0{,}48": [
+      [
+        "p",
+        "Peluang ramai yang membuat kedua nilai harapan sama."
+      ],
+      [
+        "0{,}48",
+        "Ambang 48% untuk membandingkan kedua strategi."
+      ]
+    ],
+    "R_A=(8,2,5)": [
+      [
+        "R_A",
+        "Penyesalan untuk strategi A pada tiga keadaan, mengikuti urutan kolom tabel."
+      ]
+    ],
+    "R_B=(0,6,12)": [
+      [
+        "R_B",
+        "Penyesalan untuk strategi B pada tiga keadaan, mengikuti urutan kolom tabel."
+      ]
+    ],
+    "R_C=(13,0,0)": [
+      [
+        "R_C",
+        "Penyesalan untuk strategi C pada tiga keadaan, mengikuti urutan kolom tabel."
+      ]
+    ],
+    "0{,}4\\times30+0{,}6\\times10=18": [
+      [
+        "0{,}4,\\ 0{,}6",
+        "Peluang ramai dan sepi."
+      ],
+      [
+        "30,\\ 10",
+        "Laba produksi A pada kedua keadaan."
+      ]
+    ],
+    "0{,}4\\times60-0{,}6\\times20=12": [
+      [
+        "0{,}4,\\ 0{,}6",
+        "Peluang ramai dan sepi."
+      ],
+      [
+        "60,\\ -20",
+        "Laba atau rugi produksi B pada kedua keadaan."
+      ]
+    ],
+    "0{,}4\\times60+0{,}6\\times10=30": [
+      [
+        "60,\\ 10",
+        "Laba terbaik pada masing-masing keadaan jika keadaan diketahui lebih dulu."
+      ],
+      [
+        "30",
+        "Nilai harapan sebelum biaya informasi."
+      ]
+    ],
+    "\\mathrm{EVPI}=30-18=12": [
+      [
+        "\\mathrm{EVPI}",
+        "Nilai harapan informasi sempurna."
+      ],
+      [
+        "30,\\ 18",
+        "Nilai harapan terbaik dengan dan tanpa informasi sempurna."
+      ]
+    ]
+  },
+  "sampling": {
+    "\\operatorname{E}(\\bar X)=\\mu,\\qquad \\operatorname{SE}(\\bar X)=\\frac{\\sigma}{\\sqrt n}": [
+      [
+        "\\bar X",
+        "Rata-rata dari satu sampel acak."
+      ],
+      [
+        "\\operatorname{E}(\\bar X)",
+        "Rata-rata dari distribusi sampling untuk mean."
+      ],
+      [
+        "\\operatorname{SE}(\\bar X)",
+        "Simpangan baku dari distribusi sampling mean."
+      ],
+      [
+        "\\mu,\\ \\sigma",
+        "Mean dan simpangan baku populasi."
+      ],
+      [
+        "n",
+        "Jumlah pengamatan pada setiap sampel."
+      ]
+    ],
+    "\\operatorname{E}(\\hat p)=p,\\qquad \\operatorname{SE}(\\hat p)=\\sqrt{\\frac{p(1-p)}{n}}": [
+      [
+        "\\hat p",
+        "Proporsi sukses dalam sampel."
+      ],
+      [
+        "p",
+        "Proporsi sukses di populasi."
+      ],
+      [
+        "\\operatorname{E}(\\hat p)",
+        "Rata-rata proporsi dari pengambilan sampel berulang."
+      ],
+      [
+        "\\operatorname{SE}(\\hat p)",
+        "Galat standar proporsi sampel."
+      ],
+      [
+        "n",
+        "Jumlah pengamatan pada setiap sampel."
+      ]
+    ],
+    "\\mathrm{FPC}=\\sqrt{\\frac{N-n}{N-1}}": [
+      [
+        "\\mathrm{FPC}",
+        "Faktor pengali galat standar pada sampel acak sederhana tanpa pengembalian."
+      ],
+      [
+        "N",
+        "Jumlah unit populasi, lebih besar dari satu."
+      ],
+      [
+        "n",
+        "Jumlah unit yang diambil."
+      ]
+    ],
+    "\\mathrm{SE}=\\frac{18}{\\sqrt{36}}=3": [
+      [
+        "\\mathrm{SE}",
+        "Galat standar mean sampel."
+      ],
+      [
+        "18,\\ 36",
+        "Simpangan baku populasi dan jumlah pengamatan dalam sampel pertama."
+      ]
+    ],
+    "\\mathrm{SE}=\\frac{18}{\\sqrt{144}}=1{,}5": [
+      [
+        "\\mathrm{SE}",
+        "Galat standar mean sampel."
+      ],
+      [
+        "18,\\ 144",
+        "Simpangan baku populasi yang sama dan jumlah pengamatan dalam sampel kedua."
+      ]
+    ],
+    "\\mathrm{SE}=\\sqrt{\\frac{0{,}30\\times0{,}70}{100}}\\approx0{,}04583": [
+      [
+        "\\mathrm{SE}",
+        "Galat standar proporsi sampel."
+      ],
+      [
+        "0{,}30,\\ 0{,}70",
+        "Proporsi sukses dan gagal di populasi."
+      ],
+      [
+        "100",
+        "Jumlah pengamatan."
+      ]
+    ],
+    "\\sqrt{21}\\approx4{,}583": [
+      [
+        "21",
+        "Varians jumlah sukses, dari 100 × 0,30 × 0,70."
+      ],
+      [
+        "4{,}583",
+        "Simpangan baku jumlah sukses."
+      ]
+    ],
+    "25\\le X\\le35": [
+      [
+        "X",
+        "Jumlah sukses dari 100 percobaan."
+      ],
+      [
+        "25,\\ 35",
+        "Batas inklusif yang setara dengan proporsi 25% sampai 35%."
+      ]
+    ],
+    "\\Phi(1{,}200)-\\Phi(-1{,}200)\\approx0{,}770": [
+      [
+        "\\Phi",
+        "Peluang kumulatif normal baku di kiri skor."
+      ],
+      [
+        "-1{,}200,\\ 1{,}200",
+        "Skor baku batas bawah dan atas sesudah koreksi kontinuitas."
+      ]
+    ],
+    "\\frac{20}{\\sqrt{51}}\\approx2{,}801": [
+      [
+        "20,\\ 51",
+        "Simpangan baku populasi dan ukuran sampel."
+      ],
+      [
+        "2{,}801",
+        "Galat standar sebelum koreksi populasi hingga."
+      ]
+    ],
+    "\\sqrt{\\frac{50}{100}}\\approx0{,}7071": [
+      [
+        "50,\\ 100",
+        "Hasil N−n dan N−1 untuk populasi berukuran 101."
+      ],
+      [
+        "0{,}7071",
+        "Faktor koreksi galat standar."
+      ]
+    ],
+    "z=\\frac{83-80}{1{,}980}\\approx1{,}515": [
+      [
+        "z",
+        "Skor baku batas 83 untuk rata-rata sampel."
+      ],
+      [
+        "80,\\ 1{,}980",
+        "Mean populasi dan galat standar setelah koreksi."
+      ]
+    ],
+    "P(\\bar X>83)\\approx1-\\Phi(1{,}515)\\approx0{,}065": [
+      [
+        "P(\\bar X>83)",
+        "Peluang mean sampel melebihi 83."
+      ],
+      [
+        "\\Phi(1{,}515)",
+        "Luas di kiri batas baku, sehingga komplemennya adalah luas ekor kanan."
+      ]
+    ]
+  },
+  "pendugaan": {
+    "\\hat\\mu=\\bar x,\\qquad \\hat p=\\frac{x}{n}": [
+      [
+        "\\hat\\mu,\\ \\bar x",
+        "Taksiran mean populasi dan mean sampel yang digunakan untuk menaksirnya."
+      ],
+      [
+        "\\hat p",
+        "Taksiran proporsi populasi dari sampel."
+      ],
+      [
+        "x,\\ n",
+        "Jumlah sukses dan jumlah seluruh pengamatan."
+      ]
+    ],
+    "\\text{margin galat}=\\text{nilai kritis}\\times\\mathrm{SE}": [
+      [
+        "!Margin galat",
+        "Jarak dari taksiran titik ke batas suatu interval simetris."
+      ],
+      [
+        "!Nilai kritis",
+        "Kuantil sesuai tingkat keyakinan dan distribusi acuan."
+      ],
+      [
+        "\\mathrm{SE}",
+        "Galat standar estimator."
+      ]
+    ],
+    "\\bar x\\ \\pm\\ z^*\\frac{\\sigma}{\\sqrt n}": [
+      [
+        "\\bar x",
+        "Mean sampel, pusat interval."
+      ],
+      [
+        "z^*",
+        "Nilai kritis positif dari distribusi normal baku."
+      ],
+      [
+        "\\sigma",
+        "Simpangan baku populasi yang diketahui."
+      ],
+      [
+        "n",
+        "Jumlah pengamatan."
+      ],
+      [
+        "\\pm",
+        "Gunakan minus untuk batas bawah dan plus untuk batas atas."
+      ]
+    ],
+    "\\bar x\\ \\pm\\ t^*\\frac{s}{\\sqrt n}": [
+      [
+        "\\bar x",
+        "Mean sampel, pusat interval."
+      ],
+      [
+        "t^*",
+        "Nilai kritis positif dari distribusi t dengan n−1 derajat bebas."
+      ],
+      [
+        "s",
+        "Simpangan baku sampel."
+      ],
+      [
+        "n",
+        "Jumlah pengamatan."
+      ],
+      [
+        "\\pm",
+        "Gunakan minus untuk batas bawah dan plus untuk batas atas."
+      ]
+    ],
+    "\\hat p\\ \\pm\\ z^*\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}": [
+      [
+        "\\hat p",
+        "Proporsi sukses yang teramati dalam sampel."
+      ],
+      [
+        "z^*",
+        "Nilai kritis normal baku."
+      ],
+      [
+        "n",
+        "Ukuran sampel."
+      ],
+      [
+        "\\pm",
+        "Berturut-turut membentuk batas bawah dan batas atas interval Wald."
+      ]
+    ],
+    "\\frac{\\hat p+\\frac{(z^*)^2}{2n}\\ \\pm\\ z^*\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}+\\frac{(z^*)^2}{4n^2}}}{1+\\frac{(z^*)^2}{n}}\\qquad\\text{(Wilson)}": [
+      [
+        "\\hat p",
+        "Proporsi sukses dalam sampel."
+      ],
+      [
+        "z^*",
+        "Nilai kritis normal baku."
+      ],
+      [
+        "n",
+        "Ukuran sampel."
+      ],
+      [
+        "\\pm",
+        "Gunakan minus dan plus untuk memperoleh kedua batas interval Wilson."
+      ]
+    ],
+    "(\\bar x_1-\\bar x_2)\\ \\pm\\ t^*\\sqrt{\\frac{s_1^2}{n_1}+\\frac{s_2^2}{n_2}}": [
+      [
+        "\\bar x_1,\\ \\bar x_2",
+        "Mean sampel kelompok pertama dan kedua."
+      ],
+      [
+        "s_1,\\ s_2",
+        "Simpangan baku sampel dari kedua kelompok."
+      ],
+      [
+        "n_1,\\ n_2",
+        "Ukuran sampel masing-masing kelompok independen."
+      ],
+      [
+        "t^*",
+        "Nilai kritis t dengan derajat bebas Welch."
+      ]
+    ],
+    "(\\hat p_1-\\hat p_2)\\ \\pm\\ z^*\\sqrt{\\frac{\\hat p_1(1-\\hat p_1)}{n_1}+\\frac{\\hat p_2(1-\\hat p_2)}{n_2}}": [
+      [
+        "\\hat p_1,\\ \\hat p_2",
+        "Proporsi sukses sampel dari dua kelompok independen."
+      ],
+      [
+        "n_1,\\ n_2",
+        "Ukuran sampel masing-masing kelompok."
+      ],
+      [
+        "z^*",
+        "Nilai kritis normal baku."
+      ]
+    ],
+    "n_\\mu=\\left\\lceil\\left(\\frac{z^*\\sigma}{E}\\right)^2\\right\\rceil": [
+      [
+        "n_\\mu",
+        "Ukuran sampel minimum untuk pendugaan mean dengan pendekatan ini."
+      ],
+      [
+        "z^*",
+        "Nilai kritis normal baku."
+      ],
+      [
+        "\\sigma",
+        "Simpangan baku populasi atau taksiran perencanaan."
+      ],
+      [
+        "E",
+        "Margin galat maksimum dalam satuan data."
+      ],
+      [
+        "\\lceil\\,\\cdot\\,\\rceil",
+        "Membulatkan ke bilangan bulat di atasnya bila hasilnya pecahan."
+      ]
+    ],
+    "n_p=\\left\\lceil\\frac{(z^*)^2p(1-p)}{E^2}\\right\\rceil": [
+      [
+        "n_p",
+        "Ukuran sampel minimum untuk pendugaan proporsi dengan pendekatan ini."
+      ],
+      [
+        "z^*",
+        "Nilai kritis normal baku."
+      ],
+      [
+        "p",
+        "Proporsi dugaan awal, biasanya 0,5 jika belum diketahui."
+      ],
+      [
+        "E",
+        "Margin galat maksimum dalam satuan proporsi."
+      ],
+      [
+        "\\lceil\\,\\cdot\\,\\rceil",
+        "Membulatkan hasil pecahan ke atas."
+      ]
+    ],
+    "\\hat p=\\frac{x}{n}": [
+      [
+        "\\hat p",
+        "Taksiran proporsi sukses."
+      ],
+      [
+        "x,\\ n",
+        "Jumlah sukses dan jumlah seluruh pengamatan."
+      ]
+    ],
+    "\\hat p=\\frac{63}{180}=0{,}35": [
+      [
+        "\\hat p",
+        "Taksiran proporsi pembelian ulang."
+      ],
+      [
+        "63,\\ 180",
+        "Jumlah pelanggan yang membeli ulang dan total pelanggan sampel."
+      ]
+    ],
+    "\\mathrm{SE}=\\frac{10}{\\sqrt{100}}=1": [
+      [
+        "\\mathrm{SE}",
+        "Galat standar mean sampel."
+      ],
+      [
+        "10,\\ 100",
+        "Simpangan baku populasi dan ukuran sampel."
+      ]
+    ],
+    "52\\pm1{,}96=[50{,}04\\,;\\,53{,}96]": [
+      [
+        "52,\\ 1{,}96",
+        "Mean sampel dan margin galat."
+      ],
+      [
+        "[50{,}04;53{,}96]",
+        "Batas bawah dan atas interval keyakinan 95%."
+      ]
+    ],
+    "p(1-p)=0{,}25": [
+      [
+        "p,\\ 1-p",
+        "Proporsi sukses dugaan dan komplemennya."
+      ],
+      [
+        "0{,}25",
+        "Nilai maksimum hasil kali keduanya."
+      ]
+    ],
+    "n\\ge\\frac{(1{,}96)^2(0{,}25)}{(0{,}03)^2}\\approx1\\,067{,}11": [
+      [
+        "n",
+        "Ukuran sampel minimum yang dicari."
+      ],
+      [
+        "1{,}96,\\ 0{,}03",
+        "Nilai kritis normal untuk keyakinan 95% dan margin galat yang diizinkan."
+      ],
+      [
+        "0{,}25",
+        "Nilai maksimum varians satu indikator sukses."
+      ]
+    ],
+    "\\hat p_A=0{,}55": [
+      [
+        "\\hat p_A",
+        "Proporsi sukses teramati untuk wilayah A, yaitu 88 dari 160."
+      ]
+    ],
+    "\\hat p_B=0{,}40": [
+      [
+        "\\hat p_B",
+        "Proporsi sukses teramati untuk wilayah B, yaitu 70 dari 175."
+      ]
+    ],
+    "\\mathrm{SE}=\\sqrt{\\frac{0{,}55\\times0{,}45}{160}+\\frac{0{,}40\\times0{,}60}{175}}\\approx0{,}05402": [
+      [
+        "\\mathrm{SE}",
+        "Galat standar selisih dua proporsi."
+      ],
+      [
+        "160,\\ 175",
+        "Ukuran sampel wilayah A dan B."
+      ],
+      [
+        "0{,}55,\\ 0{,}40",
+        "Proporsi sukses A dan B. Angka pasangannya adalah proporsi gagal."
+      ]
+    ],
+    "[0{,}0441\\,;\\,0{,}2559]": [
+      [
+        "0{,}0441,\\ 0{,}2559",
+        "Batas bawah dan batas atas interval untuk proporsi A dikurangi proporsi B."
+      ]
+    ],
+    "n_{\\mathrm{Slovin}}=\\frac{N}{1+Ne^2}": [
+      [
+        "n_{\\mathrm{Slovin}}",
+        "Ukuran sampel sebelum pembulatan menurut Slovin."
+      ],
+      [
+        "N",
+        "Jumlah unit populasi."
+      ],
+      [
+        "e",
+        "Margin galat dalam bentuk proporsi, misalnya 0,05 untuk lima poin persentase."
+      ]
+    ],
+    "n_{\\mathrm{Lind}}=\\pi(1-\\pi)\\left(\\frac{z^*}{e}\\right)^2": [
+      [
+        "n_{\\mathrm{Lind}}",
+        "Ukuran sampel awal sebelum pembulatan menurut rumus Lind untuk proporsi."
+      ],
+      [
+        "\\pi",
+        "Proporsi dugaan dalam paket."
+      ],
+      [
+        "z^*",
+        "Nilai kritis normal menurut tingkat keyakinan."
+      ],
+      [
+        "e",
+        "Margin galat dalam bentuk proporsi."
+      ]
+    ],
+    "P\\!\\left(\\lvert T_{n-1}\\rvert>t^*\\right)=\\alpha": [
+      [
+        "T_{n-1}",
+        "Peubah acak t Student dengan n−1 derajat bebas."
+      ],
+      [
+        "t^*",
+        "Nilai kritis positif untuk kedua sisi."
+      ],
+      [
+        "\\alpha",
+        "Total peluang di kedua ekor."
+      ],
+      [
+        "n",
+        "Banyak pengamatan pada sampel."
+      ]
+    ],
+    "E_t=t^*\\frac{s}{\\sqrt n}": [
+      [
+        "E_t",
+        "Margin galat pada interval berbasis t."
+      ],
+      [
+        "t^*",
+        "Nilai kritis t positif."
+      ],
+      [
+        "s",
+        "Simpangan baku sampel."
+      ],
+      [
+        "n",
+        "Jumlah pengamatan."
+      ]
+    ]
+  },
+  "uji-z": {
+    "p_{\\mathrm{kiri}}=\\Phi(z),\\qquad p_{\\mathrm{kanan}}=1-\\Phi(z)": [
+      [
+        "p_{\\mathrm{kiri}},\\ p_{\\mathrm{kanan}}",
+        "Nilai p untuk hipotesis alternatif sisi kiri atau sisi kanan."
+      ],
+      [
+        "z",
+        "Statistik uji Z yang teramati."
+      ],
+      [
+        "\\Phi",
+        "Peluang kumulatif normal baku di kiri skor yang dimasukkan."
+      ]
+    ],
+    "p_{\\mathrm{dua\\ sisi}}=2\\Phi(-\\lvert z\\rvert)": [
+      [
+        "p_{\\mathrm{dua\\ sisi}}",
+        "Nilai p dalam uji dua sisi, mencakup kedua ekor."
+      ],
+      [
+        "\\lvert z\\rvert",
+        "Besar statistik Z tanpa tandanya."
+      ],
+      [
+        "\\Phi",
+        "Fungsi kumulatif normal baku."
+      ]
+    ],
+    "z=\\frac{\\bar x-\\mu_0}{\\sigma/\\sqrt n}": [
+      [
+        "z",
+        "Statistik uji Z untuk satu mean."
+      ],
+      [
+        "\\bar x",
+        "Mean sampel."
+      ],
+      [
+        "\\mu_0",
+        "Mean yang dinyatakan pada batas hipotesis nol."
+      ],
+      [
+        "\\sigma,\\ n",
+        "Simpangan baku populasi dan jumlah pengamatan."
+      ]
+    ],
+    "z=\\frac{(\\bar x_1-\\bar x_2)-\\Delta_0}{\\sqrt{\\frac{\\sigma_1^2}{n_1}+\\frac{\\sigma_2^2}{n_2}}}": [
+      [
+        "z",
+        "Statistik uji Z untuk selisih dua mean independen."
+      ],
+      [
+        "\\bar x_1,\\ \\bar x_2",
+        "Mean sampel kelompok pertama dan kedua."
+      ],
+      [
+        "\\Delta_0",
+        "Selisih mean menurut hipotesis nol."
+      ],
+      [
+        "\\sigma_1,\\ \\sigma_2",
+        "Simpangan baku populasi masing-masing kelompok."
+      ],
+      [
+        "n_1,\\ n_2",
+        "Ukuran sampel masing-masing kelompok."
+      ]
+    ],
+    "z=\\frac{\\hat p-p_0}{\\sqrt{p_0(1-p_0)/n}}": [
+      [
+        "z",
+        "Statistik uji Z untuk satu proporsi."
+      ],
+      [
+        "\\hat p",
+        "Proporsi sukses sampel."
+      ],
+      [
+        "p_0",
+        "Proporsi sukses menurut hipotesis nol."
+      ],
+      [
+        "n",
+        "Jumlah pengamatan."
+      ]
+    ],
+    "\\widetilde p=\\frac{x_1+x_2}{n_1+n_2}": [
+      [
+        "\\widetilde p",
+        "Proporsi sukses gabungan ketika hipotesis nol mengasumsikan kedua proporsi sama."
+      ],
+      [
+        "x_1,\\ x_2",
+        "Jumlah sukses pada kelompok pertama dan kedua."
+      ],
+      [
+        "n_1,\\ n_2",
+        "Ukuran sampel masing-masing kelompok."
+      ]
+    ],
+    "z=\\frac{\\hat p_1-\\hat p_2}{\\sqrt{\\widetilde p(1-\\widetilde p)(1/n_1+1/n_2)}}": [
+      [
+        "z",
+        "Statistik uji Z untuk kesamaan dua proporsi."
+      ],
+      [
+        "\\hat p_1,\\ \\hat p_2",
+        "Proporsi sukses teramati di kedua kelompok."
+      ],
+      [
+        "\\widetilde p",
+        "Proporsi sukses gabungan di bawah hipotesis nol."
+      ],
+      [
+        "n_1,\\ n_2",
+        "Ukuran sampel kedua kelompok."
+      ]
+    ],
+    "\\operatorname{Daya}(\\theta_1)=1-\\beta(\\theta_1)": [
+      [
+        "\\operatorname{Daya}(\\theta_1)",
+        "Peluang menolak hipotesis nol jika parameter sebenarnya bernilai alternatif ini."
+      ],
+      [
+        "\\theta_1",
+        "Nilai parameter alternatif tertentu."
+      ],
+      [
+        "\\beta(\\theta_1)",
+        "Peluang gagal menolak hipotesis nol pada nilai alternatif tersebut."
+      ]
+    ],
+    "H_1:\\mu<10": [
+      [
+        "H_1",
+        "Hipotesis alternatif bahwa mean sesudah perubahan lebih rendah dari 10 hari."
+      ],
+      [
+        "\\mu",
+        "Mean waktu izin sesudah perubahan."
+      ]
+    ],
+    "H_0:\\mu\\ge10": [
+      [
+        "H_0",
+        "Hipotesis nol bahwa mean sesudah perubahan setidaknya 10 hari."
+      ],
+      [
+        "10",
+        "Batas yang digunakan untuk menghitung statistik uji."
+      ]
+    ],
+    "\\mathrm{SE}=\\frac{5}{\\sqrt{100}}=0{,}5": [
+      [
+        "\\mathrm{SE}",
+        "Galat standar mean sampel."
+      ],
+      [
+        "5,\\ 100",
+        "Simpangan baku populasi dan jumlah pengamatan."
+      ]
+    ],
+    "z=\\frac{51-50}{0{,}5}=2": [
+      [
+        "z",
+        "Statistik uji Z."
+      ],
+      [
+        "51,\\ 50,\\ 0{,}5",
+        "Mean sampel, mean menurut hipotesis nol, dan galat standar."
+      ]
+    ],
+    "p\\approx0{,}0455": [
+      [
+        "p",
+        "Nilai p dua sisi untuk statistik Z sebesar 2."
+      ]
+    ],
+    "\\widetilde p=\\frac{122}{245}\\approx0{,}4980": [
+      [
+        "\\widetilde p",
+        "Proporsi sukses gabungan di bawah hipotesis nol kesamaan proporsi."
+      ],
+      [
+        "122,\\ 245",
+        "Total sukses dan total observasi dari dua kelompok."
+      ]
+    ],
+    "\\mathrm{SE}=\\sqrt{\\widetilde p(1-\\widetilde p)\\left(\\frac{1}{120}+\\frac{1}{125}\\right)}\\approx0{,}06390": [
+      [
+        "\\mathrm{SE}",
+        "Galat standar selisih proporsi di bawah hipotesis nol."
+      ],
+      [
+        "\\widetilde p",
+        "Proporsi sukses gabungan."
+      ],
+      [
+        "120,\\ 125",
+        "Ukuran sampel masing-masing kelompok."
+      ]
+    ],
+    "z\\approx3{,}13": [
+      [
+        "z",
+        "Statistik uji Z untuk perbedaan proporsi, yaitu selisih 0,20 dibagi galat standar sekitar 0,06390."
+      ]
+    ],
+    "p\\approx0{,}00175": [
+      [
+        "p",
+        "Nilai p dua sisi berdasarkan statistik Z sekitar 3,13."
+      ]
+    ],
+    "\\bar x_{\\mathrm{kritis}}=100+1{,}645\\times2\\approx103{,}29": [
+      [
+        "\\bar x_{\\mathrm{kritis}}",
+        "Nilai mean sampel yang menjadi batas penolakan."
+      ],
+      [
+        "100,\\ 1{,}645,\\ 2",
+        "Mean nol, kuantil kritis normal sisi kanan, dan galat standar."
+      ]
+    ],
+    "z=\\frac{103{,}29-104}{2}\\approx-0{,}355": [
+      [
+        "z",
+        "Skor baku dari batas penolakan bila mean sebenarnya 104."
+      ],
+      [
+        "103{,}29,\\ 2",
+        "Batas penolakan pada skala asal dan galat standar."
+      ]
+    ],
+    "P_{104}(\\bar X>103{,}29)\\approx0{,}639": [
+      [
+        "P_{104}",
+        "Peluang yang dihitung saat mean populasi sebenarnya 104."
+      ],
+      [
+        "\\bar X>103{,}29",
+        "Kejadian penolakan hipotesis nol berdasarkan mean sampel."
+      ]
+    ]
+  },
+  "uji-t": {
+    "t=\\frac{\\bar x-\\mu_0}{s/\\sqrt n},\\qquad \\mathrm{df}=n-1": [
+      [
+        "t",
+        "Statistik uji t untuk satu mean."
+      ],
+      [
+        "\\bar x,\\ \\mu_0",
+        "Mean sampel dan mean menurut hipotesis nol."
+      ],
+      [
+        "s,\\ n",
+        "Simpangan baku sampel dan ukuran sampel."
+      ],
+      [
+        "\\mathrm{df}",
+        "Derajat bebas untuk distribusi t."
+      ]
+    ],
+    "t=\\frac{\\bar d-\\delta_0}{s_d/\\sqrt n},\\qquad \\mathrm{df}=n-1": [
+      [
+        "t",
+        "Statistik uji t berpasangan."
+      ],
+      [
+        "\\bar d",
+        "Rata-rata selisih per pasangan."
+      ],
+      [
+        "\\delta_0",
+        "Rata-rata selisih menurut hipotesis nol."
+      ],
+      [
+        "s_d,\\ n",
+        "Simpangan baku selisih dan jumlah pasangan."
+      ],
+      [
+        "\\mathrm{df}",
+        "Derajat bebas untuk distribusi t."
+      ]
+    ],
+    "t=\\frac{(\\bar x_1-\\bar x_2)-\\delta_0}{\\sqrt{a+b}}": [
+      [
+        "t",
+        "Statistik uji Welch untuk selisih dua mean."
+      ],
+      [
+        "\\bar x_1,\\ \\bar x_2",
+        "Mean sampel dari kelompok independen."
+      ],
+      [
+        "\\delta_0",
+        "Selisih mean menurut hipotesis nol."
+      ],
+      [
+        "a,\\ b",
+        "Varians mean yang ditaksir dari kelompok 1 dan 2, yaitu varians sampel dibagi ukuran tiap kelompok."
+      ]
+    ],
+    "\\nu=\\frac{(a+b)^2}{\\frac{a^2}{n_1-1}+\\frac{b^2}{n_2-1}}": [
+      [
+        "\\nu",
+        "Derajat bebas pendekatan Welch, yang dapat berupa pecahan."
+      ],
+      [
+        "a,\\ b",
+        "Komponen varians mean dari kelompok pertama dan kedua."
+      ],
+      [
+        "n_1,\\ n_2",
+        "Ukuran sampel masing-masing kelompok."
+      ]
+    ],
+    "s_p^2=\\frac{(n_1-1)s_1^2+(n_2-1)s_2^2}{n_1+n_2-2}": [
+      [
+        "s_p^2",
+        "Varians gabungan ketika varians kedua populasi diasumsikan sama."
+      ],
+      [
+        "s_1^2,\\ s_2^2",
+        "Varians sampel masing-masing kelompok."
+      ],
+      [
+        "n_1,\\ n_2",
+        "Ukuran sampel masing-masing kelompok."
+      ],
+      [
+        "n_1+n_2-2",
+        "Derajat bebas gabungan."
+      ]
+    ],
+    "\\mathrm{SE}=s_p\\sqrt{\\frac{1}{n_1}+\\frac{1}{n_2}}": [
+      [
+        "\\mathrm{SE}",
+        "Galat standar selisih mean dua kelompok independen."
+      ],
+      [
+        "s_p",
+        "Simpangan baku gabungan."
+      ],
+      [
+        "n_1,\\ n_2",
+        "Ukuran sampel masing-masing kelompok."
+      ]
+    ],
+    "\\mathrm{df}=8-1=7": [
+      [
+        "\\mathrm{df}",
+        "Derajat bebas distribusi t."
+      ],
+      [
+        "8",
+        "Jumlah pedagang dengan data sebelum dan sesudah."
+      ]
+    ],
+    "\\mathrm{SE}=\\frac6{\\sqrt9}=2": [
+      [
+        "\\mathrm{SE}",
+        "Galat standar mean."
+      ],
+      [
+        "6,\\ 9",
+        "Simpangan baku sampel dan jumlah pengamatan."
+      ]
+    ],
+    "t=\\frac{24-20}{2}=2": [
+      [
+        "t",
+        "Statistik uji t satu sampel."
+      ],
+      [
+        "24,\\ 20,\\ 2",
+        "Mean sampel, mean menurut hipotesis nol, dan galat standar."
+      ]
+    ],
+    "p\\approx0{,}0805": [
+      [
+        "p",
+        "Nilai p dua sisi untuk t sebesar 2 dengan delapan derajat bebas."
+      ]
+    ],
+    "s_d=\\sqrt{\\frac45}\\approx0{,}8944": [
+      [
+        "s_d",
+        "Simpangan baku selisih berpasangan."
+      ],
+      [
+        "4,\\ 5",
+        "Jumlah kuadrat deviasi selisih dan jumlah pasangan dikurangi satu."
+      ]
+    ],
+    "t=\\frac{2}{0{,}3651}\\approx5{,}477": [
+      [
+        "t",
+        "Statistik uji t berpasangan."
+      ],
+      [
+        "2,\\ 0{,}3651",
+        "Mean selisih dari nol dan galat standarnya."
+      ]
+    ],
+    "p\\approx0{,}0028": [
+      [
+        "p",
+        "Nilai p dua sisi untuk t sekitar 5,477 dengan lima derajat bebas."
+      ]
+    ],
+    "a=\\frac{25}{8}=3{,}125": [
+      [
+        "a",
+        "Taksiran varians mean untuk kelompok A."
+      ],
+      [
+        "25,\\ 8",
+        "Varians sampel A dan jumlah pengamatan A."
+      ]
+    ],
+    "b=\\frac{4}{12}\\approx0{,}3333": [
+      [
+        "b",
+        "Taksiran varians mean untuk kelompok B."
+      ],
+      [
+        "4,\\ 12",
+        "Varians sampel B dan jumlah pengamatan B."
+      ]
+    ],
+    "\\sqrt{a+b}\\approx1{,}860": [
+      [
+        "\\sqrt{a+b}",
+        "Galat standar Welch, dengan a dan b mewakili komponen varians mean kedua kelompok."
+      ]
+    ],
+    "s_p^2=\\frac{7\\times25+11\\times4}{18}\\approx12{,}167": [
+      [
+        "s_p^2",
+        "Varians sampel gabungan."
+      ],
+      [
+        "25,\\ 4",
+        "Varians sampel A dan B."
+      ],
+      [
+        "7,\\ 11,\\ 18",
+        "Derajat bebas tiap kelompok dan jumlahnya."
+      ]
+    ],
+    "p\\approx0{,}0057": [
+      [
+        "p",
+        "Nilai p dua sisi untuk uji dengan varians gabungan dan 18 derajat bebas."
+      ]
+    ],
+    "p=2\\left[1-F_{\\mathrm{t},\\,n-1}\\!\\left(\\lvert t_{\\mathrm{obs}}\\rvert\\right)\\right]": [
+      [
+        "p",
+        "Nilai p dua sisi."
+      ],
+      [
+        "F_{\\mathrm{t},\\,n-1}",
+        "Fungsi kumulatif t Student dengan n−1 derajat bebas."
+      ],
+      [
+        "t_{\\mathrm{obs}}",
+        "Statistik t yang dihitung dari data berpasangan."
+      ],
+      [
+        "n",
+        "Jumlah pasangan lengkap."
+      ]
+    ]
+  },
+  "regresi": {
+    "r=\\frac{S_{xy}}{\\sqrt{S_{xx}S_{yy}}}": [
+      [
+        "r",
+        "Koefisien korelasi Pearson."
+      ],
+      [
+        "S_{xy}",
+        "Jumlah hasil kali deviasi X dan Y dari rata-rata masing-masing."
+      ],
+      [
+        "S_{xx},\\ S_{yy}",
+        "Jumlah kuadrat deviasi X dan Y dari rata-rata masing-masing."
+      ]
+    ],
+    "S_{xy}=\\sum_i(x_i-\\bar x)(y_i-\\bar y)": [
+      [
+        "S_{xy}",
+        "Jumlah hasil kali deviasi dua variabel."
+      ],
+      [
+        "x_i,\\ y_i",
+        "Nilai X dan Y pada pasangan pengamatan ke-i."
+      ],
+      [
+        "\\bar x,\\ \\bar y",
+        "Rata-rata kedua variabel."
+      ],
+      [
+        "i",
+        "Indeks pasangan pengamatan."
+      ]
+    ],
+    "\\hat y=a+bx,\\qquad b=\\frac{S_{xy}}{S_{xx}},\\qquad a=\\bar y-b\\bar x": [
+      [
+        "\\hat y",
+        "Taksiran Y pada nilai x yang diberikan."
+      ],
+      [
+        "a,\\ b",
+        "Intersep dan kemiringan garis regresi."
+      ],
+      [
+        "x",
+        "Nilai variabel penjelas yang dimasukkan."
+      ],
+      [
+        "S_{xy},\\ S_{xx}",
+        "Jumlah hasil kali deviasi dan jumlah kuadrat deviasi X."
+      ],
+      [
+        "\\bar y,\\ \\bar x",
+        "Rata-rata sampel Y dan X."
+      ]
+    ],
+    "e_i=y_i-\\hat y_i,\\qquad \\mathrm{SSE}=\\sum_i e_i^2": [
+      [
+        "e_i",
+        "Residual pengamatan ke-i."
+      ],
+      [
+        "y_i,\\ \\hat y_i",
+        "Nilai aktual dan taksiran pada pengamatan ke-i."
+      ],
+      [
+        "\\mathrm{SSE}",
+        "Jumlah kuadrat residual."
+      ]
+    ],
+    "\\mathrm{SST}=\\sum_i(y_i-\\bar y)^2,\\qquad R^2=1-\\frac{\\mathrm{SSE}}{\\mathrm{SST}}": [
+      [
+        "\\mathrm{SST}",
+        "Jumlah kuadrat deviasi Y dari rata-ratanya."
+      ],
+      [
+        "y_i,\\ \\bar y",
+        "Nilai aktual ke-i dan rata-rata Y."
+      ],
+      [
+        "\\mathrm{SSE}",
+        "Jumlah kuadrat residual."
+      ],
+      [
+        "R^2",
+        "Proporsi variasi total Y yang terjelaskan oleh model dengan intersep."
+      ]
+    ],
+    "s_e=\\sqrt{\\frac{\\mathrm{SSE}}{n-2}},\\qquad \\operatorname{SE}(b)=\\frac{s_e}{\\sqrt{S_{xx}}}": [
+      [
+        "s_e",
+        "Taksiran simpangan baku galat regresi."
+      ],
+      [
+        "\\mathrm{SSE}",
+        "Jumlah kuadrat residual."
+      ],
+      [
+        "n",
+        "Jumlah pasangan observasi."
+      ],
+      [
+        "\\operatorname{SE}(b)",
+        "Galat standar kemiringan OLS."
+      ],
+      [
+        "S_{xx}",
+        "Jumlah kuadrat deviasi X dari rata-ratanya."
+      ]
+    ],
+    "t=\\frac{b-\\beta_{1,0}}{\\operatorname{SE}(b)}": [
+      [
+        "t",
+        "Statistik uji kemiringan regresi."
+      ],
+      [
+        "b",
+        "Kemiringan garis pada sampel."
+      ],
+      [
+        "\\beta_{1,0}",
+        "Kemiringan populasi menurut hipotesis nol."
+      ],
+      [
+        "\\operatorname{SE}(b)",
+        "Galat standar taksiran kemiringan."
+      ]
+    ],
+    "t=r\\sqrt{\\frac{n-2}{1-r^2}},\\qquad \\mathrm{df}=n-2": [
+      [
+        "t",
+        "Statistik uji korelasi Pearson saat korelasi populasi menurut hipotesis nol bernilai nol."
+      ],
+      [
+        "r",
+        "Koefisien korelasi Pearson sampel."
+      ],
+      [
+        "n",
+        "Jumlah pasangan observasi."
+      ],
+      [
+        "\\mathrm{df}",
+        "Derajat bebas uji."
+      ]
+    ],
+    "b=\\frac{24}{12}=2": [
+      [
+        "b",
+        "Kemiringan garis regresi."
+      ],
+      [
+        "24,\\ 12",
+        "Jumlah hasil kali deviasi X dan Y serta jumlah kuadrat deviasi X."
+      ]
+    ],
+    "a=10-2\\times4=2": [
+      [
+        "a",
+        "Intersep garis regresi."
+      ],
+      [
+        "10,\\ 2,\\ 4",
+        "Rata-rata Y, kemiringan, dan rata-rata X."
+      ]
+    ],
+    "\\hat y=2+2x": [
+      [
+        "\\hat y",
+        "Taksiran Y untuk nilai penjelas x."
+      ],
+      [
+        "2",
+        "Suku pertama adalah intersep. Koefisien x adalah kemiringan yang kebetulan juga 2."
+      ]
+    ],
+    "t=0{,}60\\sqrt{\\frac{10}{1-0{,}36}}\\approx2{,}372": [
+      [
+        "t",
+        "Statistik uji korelasi Pearson."
+      ],
+      [
+        "0{,}60,\\ 0{,}36",
+        "Korelasi sampel dan kuadratnya."
+      ],
+      [
+        "10",
+        "Derajat bebas."
+      ]
+    ],
+    "p\\approx0{,}039": [
+      [
+        "p",
+        "Nilai p dua sisi untuk uji korelasi berdasarkan t sekitar 2,372."
+      ]
+    ],
+    "s_e=\\sqrt{\\frac{80}{8}}=\\sqrt{10}": [
+      [
+        "s_e",
+        "Taksiran simpangan baku galat regresi."
+      ],
+      [
+        "80,\\ 8",
+        "Jumlah kuadrat residual dan derajat bebas."
+      ]
+    ],
+    "\\operatorname{SE}(b)=\\frac{\\sqrt{10}}{\\sqrt{40}}=0{,}5": [
+      [
+        "\\operatorname{SE}(b)",
+        "Galat standar kemiringan regresi."
+      ],
+      [
+        "\\sqrt{10},\\ \\sqrt{40}",
+        "Simpangan baku residual dan akar jumlah kuadrat deviasi X."
+      ]
+    ],
+    "t=\\frac{1{,}8}{0{,}5}=3{,}6": [
+      [
+        "t",
+        "Statistik uji kemiringan terhadap nol."
+      ],
+      [
+        "1{,}8,\\ 0{,}5",
+        "Kemiringan sampel dan galat standarnya."
+      ]
+    ],
+    "1{,}8\\pm2{,}306\\times0{,}5=[0{,}647\\,;\\,2{,}953]": [
+      [
+        "1{,}8,\\ 2{,}306,\\ 0{,}5",
+        "Kemiringan sampel, nilai kritis t, dan galat standar kemiringan."
+      ],
+      [
+        "[0{,}647;2{,}953]",
+        "Batas interval 95% untuk kemiringan."
+      ]
+    ]
+  },
+  "chi-kuadrat": {
+    "U=\\sum_{i=1}^{\\nu}Z_i^2\\sim\\chi^2_{\\nu}": [
+      [
+        "U",
+        "Peubah hasil penjumlahan kuadrat normal baku."
+      ],
+      [
+        "Z_i",
+        "Peubah normal baku independen ke-i."
+      ],
+      [
+        "\\nu",
+        "Banyaknya peubah yang dikuadratkan, sekaligus derajat bebas."
+      ],
+      [
+        "\\chi_\\nu^2",
+        "Distribusi khi-kuadrat yang diikuti oleh U."
+      ]
+    ],
+    "\\operatorname{E}(U)=\\nu,\\qquad \\operatorname{Var}(U)=2\\nu": [
+      [
+        "\\operatorname{E}(U)",
+        "Rata-rata dari peubah khi-kuadrat U."
+      ],
+      [
+        "\\operatorname{Var}(U)",
+        "Varians peubah U."
+      ],
+      [
+        "\\nu",
+        "Derajat bebas distribusi."
+      ]
+    ],
+    "\\chi^2=\\sum_{i=1}^{k}\\frac{(O_i-E_i)^2}{E_i}": [
+      [
+        "\\chi^2",
+        "Statistik Pearson untuk uji kesesuaian."
+      ],
+      [
+        "O_i",
+        "Frekuensi yang teramati pada kategori ke-i."
+      ],
+      [
+        "E_i",
+        "Frekuensi harapan menurut hipotesis nol pada kategori ke-i."
+      ],
+      [
+        "k",
+        "Jumlah kategori yang dibandingkan."
+      ]
+    ],
+    "E_{ij}=\\frac{R_i C_j}{n},\\qquad \\mathrm{df}=(r-1)(c-1)": [
+      [
+        "E_{ij}",
+        "Hitungan harapan untuk sel baris i, kolom j."
+      ],
+      [
+        "R_i,\\ C_j",
+        "Total hitungan baris i dan kolom j."
+      ],
+      [
+        "n",
+        "Jumlah observasi dalam tabel."
+      ],
+      [
+        "r,\\ c",
+        "Banyaknya baris dan kolom kategori."
+      ],
+      [
+        "\\mathrm{df}",
+        "Derajat bebas untuk uji independensi atau homogenitas."
+      ]
+    ],
+    "\\chi^2=\\frac{(n-1)s^2}{\\sigma_0^2},\\qquad \\mathrm{df}=n-1": [
+      [
+        "\\chi^2",
+        "Statistik khi-kuadrat untuk uji satu varians."
+      ],
+      [
+        "s^2",
+        "Varians sampel."
+      ],
+      [
+        "\\sigma_0^2",
+        "Varians populasi menurut hipotesis nol."
+      ],
+      [
+        "n,\\ \\mathrm{df}",
+        "Ukuran sampel dan derajat bebas uji."
+      ]
+    ],
+    "r_{\\mathrm{Pearson}}=\\frac{O-E}{\\sqrt E}": [
+      [
+        "r_{\\mathrm{Pearson}}",
+        "Residual Pearson pada sebuah sel atau kategori."
+      ],
+      [
+        "O",
+        "Hitungan observasi pada sel tersebut."
+      ],
+      [
+        "E",
+        "Hitungan harapan menurut hipotesis nol."
+      ]
+    ],
+    "100\\times0{,}40=40": [
+      [
+        "100,\\ 0{,}40",
+        "Jumlah pelanggan dan proporsi tunai menurut model."
+      ],
+      [
+        "40",
+        "Hitungan pelanggan tunai yang diharapkan."
+      ]
+    ],
+    "100\\times0{,}60=60": [
+      [
+        "100,\\ 0{,}60",
+        "Jumlah pelanggan dan proporsi digital menurut model."
+      ],
+      [
+        "60",
+        "Hitungan pelanggan digital yang diharapkan."
+      ]
+    ],
+    "\\frac{100}{3}": [
+      [
+        "100,\\ 3",
+        "Jumlah pengamatan dan jumlah kategori dengan peluang setara."
+      ]
+    ],
+    "\\chi^2=\\sum_{i=1}^{3}\\frac{(O_i-100/3)^2}{100/3}=14": [
+      [
+        "\\chi^2",
+        "Statistik uji kesesuaian."
+      ],
+      [
+        "O_i",
+        "Hitungan teramati pada kategori ke-i."
+      ],
+      [
+        "100/3",
+        "Hitungan harapan untuk tiap kategori."
+      ]
+    ],
+    "p=\\mathrm e^{-7}\\approx0{,}00091": [
+      [
+        "p",
+        "Nilai p ekor kanan ketika statistik khi-kuadrat bernilai 14 dengan dua derajat bebas."
+      ],
+      [
+        "\\mathrm e",
+        "Basis logaritma natural."
+      ]
+    ],
+    "\\chi^2=\\frac{9}{42}+\\frac{9}{18}+\\frac{9}{28}+\\frac{9}{12}\\approx1{,}786": [
+      [
+        "\\chi^2",
+        "Statistik uji independensi dua atribut."
+      ],
+      [
+        "9",
+        "Kuadrat selisih hitungan teramati dan harapan pada setiap sel."
+      ],
+      [
+        "42,\\ 18,\\ 28,\\ 12",
+        "Hitungan harapan masing-masing sel."
+      ]
+    ],
+    "p\\approx0{,}181": [
+      [
+        "p",
+        "Nilai p ekor kanan untuk statistik khi-kuadrat sekitar 1,786 dengan satu derajat bebas."
+      ]
+    ],
+    "\\chi^2=\\frac{15\\times25}{9}\\approx41{,}667": [
+      [
+        "\\chi^2",
+        "Statistik uji satu varians."
+      ],
+      [
+        "15,\\ 25,\\ 9",
+        "Derajat bebas, varians sampel, dan varians menurut hipotesis nol."
+      ]
+    ]
+  }
+}

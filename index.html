@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pelajari statistika dasar lewat teori, penjelasan sederhana, grafik interaktif, dan latihan bertahap sesuai RPS EKU60004.">
+  <meta name="theme-color" content="#142c25">
+  <title>Dasar-Dasar Statistika</title>
+  <link rel="icon" href="./assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script defer src="./assets/materi.js"></script>
+  <script defer src="./assets/hitung.js"></script>
+  <script defer src="./assets/rumus.js"></script>
+  <script defer src="./assets/lab.js"></script>
+  <script defer src="./assets/spreadsheet.js"></script>
+  <script defer src="./assets/distribusi-materi.js"></script>
+  <script defer src="./assets/distribusi.js"></script>
+  <script defer src="./assets/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Lewati ke konten</a>
+  <button class="nav-shade" id="nav-shade" type="button" aria-label="Tutup navigasi" hidden></button>
+  <aside class="sidebar" id="sidebar" aria-label="Navigasi kursus">
+    <a class="brand" href="#beranda">
+      <img src="./assets/logo.png" width="39" height="39" alt="">
+      <span><strong>Statistika Dasar</strong><small>EKU60004</small></span>
+    </a>
+    <nav id="nav" aria-label="Daftar bab"></nav>
+    <div class="progress"><div><span>Progres belajar</span><strong id="progress-value">0/16</strong></div>
+      <progress id="progress-bar" value="0" max="16" aria-label="Bab selesai"></progress>
+    </div>
+  </aside>
+  <main id="main" tabindex="-1">
+    <header class="topbar">
+      <div class="breadcrumb"><button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="Buka navigasi"><i class="icon-menu" aria-hidden="true"></i></button><span>Ruang Belajar</span><span class="crumb-divider">/</span><strong id="crumb">Beranda</strong></div>
+      <a class="reference-link" href="#referensi">Referensi <i class="icon-arrow" aria-hidden="true"></i></a>
+    </header>
+    <div id="view"></div>
+  </main>
+</body>
+</html>
